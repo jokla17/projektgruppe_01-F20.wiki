@@ -1,1 +1,1 @@
-Agendaer på møder og vejledermøder herunder - seneste agenda øverst
+Agendaer på gruppemøder herunder - seneste agenda øverst
