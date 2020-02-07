@@ -1,1 +1,1 @@
-Skriv logbog herunder - seneste møde øverst
+Skriv logbog herunder - seneste møde øverst. Hvad blev lavet på dagen m.m.
