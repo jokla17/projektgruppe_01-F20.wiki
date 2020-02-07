@@ -1,0 +1,1 @@
+Hvad konkret information blev der drøftet med vejlederen om?
