@@ -1,1 +1,1 @@
-Hvad konkret information blev der drøftet med vejlederen om? - Senest referat øverst.
+Hvad konkret information blev der drøftet med vejlederen om? - seneste referat øverst.
