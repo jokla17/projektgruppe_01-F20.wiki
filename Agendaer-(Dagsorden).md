@@ -1,1 +1,2 @@
-Agendaer på gruppemøder herunder - seneste agenda øverst
+Agendaer på gruppemøder herunder - seneste agenda øverst.
+Hvad skal laves til næsten gang m.m.
