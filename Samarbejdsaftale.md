@@ -1,2 +1,2 @@
-Link til samarbejdsaftale: 
-https://teams.microsoft.com/l/file/3E165E65-39FE-429D-9370-8294C3F4A402?tenantId=9a97c27d-b83e-4694-b353-54bdbf18ab5b&fileType=docx&objectUrl=https%3A%2F%2Fsyddanskuni.sharepoint.com%2Fsites%2F2.Semesterprojekt800%2FDelte%20dokumenter%2FGeneral%2FSamarbejdsaftale.docx&baseUrl=https%3A%2F%2Fsyddanskuni.sharepoint.com%2Fsites%2F2.Semesterprojekt800&serviceName=teams&threadId=19:c55e17a8ccbe42bdb68957403bcfc11b@thread.skype&groupId=13e01329-b8fc-4b07-b786-3e34a2e89c58
+## Link til samarbejdsaftale
+https://syddanskuni.sharepoint.com/:w:/s/2.Semesterprojekt800/EWVeFj7-OZ1Ck3CClMP0pAIBQrYpaRl5XzHoNuX1O6yNOw?e=JauyNJ
