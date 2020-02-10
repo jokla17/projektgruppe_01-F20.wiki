@@ -3,7 +3,7 @@ Hvad skal laves til næsten gang mht. gruppemøde.
 
 -------------------------------------------------------------------
 
-Dagsorden for gruppemøde d. 10/02-2020:
+Dagsorden for gruppemøde d. 11/02-2020:
 * N/A
 
 Evt yderligere punkter:
