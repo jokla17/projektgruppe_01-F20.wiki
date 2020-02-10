@@ -20,6 +20,7 @@ faste punkter på dagsordenen? Hvem skal være ordstyrer? referent? Hvornår ska
 
 Evt yderligere punkter:
 * Fremvisning af gruppekontrakt, vejlederkontrakt og belbin circle
+* Del teams gruppen samt Github repo med Kennth 
 * Kristian droppet ud
 
 -------------------------------------------------------------------
