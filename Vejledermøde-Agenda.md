@@ -3,23 +3,23 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 -------------------------------------------------------------------
 
 Dagsorden for vejledermøde d. 11/02-2020:
-Gensidig præsentation af vejleder og gruppe 
-Drøftelse af projektet og projektforløbet 
-Fremlæg 
-Projektetablering og udarbejdelse af projektforslag, herunder samarbejdsaftale og vejlederaftale 
-Belbin gruppeprofil
-Gruppelogbog 
-Hvordan bruger gruppen Github?
-Hvordan bruger gruppen Github til skrivning af gruppelogbog, herunder referater
-Vejledningsmøder 
-Hvordnår er fristen for at I udsender mødeindkaldelse med dagsorden til vejleder? Gør IO det med link til Github? Er der
+* Gensidig præsentation af vejleder og gruppe 
+* Drøftelse af projektet og projektforløbet 
+* Fremlæg 
+* Projektetablering og udarbejdelse af projektforslag, herunder samarbejdsaftale og vejlederaftale 
+* Belbin gruppeprofil
+* Gruppelogbog 
+* Hvordan bruger gruppen Github?
+* Hvordan bruger gruppen Github til skrivning af gruppelogbog, herunder referater
+* Vejledningsmøder 
+* Hvordnår er fristen for at I udsender mødeindkaldelse med dagsorden til vejleder? Gør IO det med link til Github? Er der
 faste punkter på dagsordenen? Hvem skal være ordstyrer? referent? Hvornår skal referatet være færdigt? 
-Næste møde 
-Forberedelse 
-Punkter der er kendt allerede
+* Næste møde 
+* Forberedelse 
+* Punkter der er kendt allerede
 
 Evt yderligere punkter:
-Fremvisning af gruppekontrakt, vejlederkontrakt og belbin circle
-Kristian droppet ud
+* Fremvisning af gruppekontrakt, vejlederkontrakt og belbin circle
+* Kristian droppet ud
 
 -------------------------------------------------------------------
