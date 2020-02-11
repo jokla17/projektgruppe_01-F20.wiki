@@ -1,2 +1,2 @@
 ## Link til vejlederaftale
-https://syddanskuni.sharepoint.com/:w:/s/2.Semesterprojekt800/ERe5Ng4UdcdGnCFWYqas1d8BcPIdLDWYCF4NxCVOljAORg?e=9wi5GE
+https://teams.microsoft.com/l/file/0E36B917-7514-46C7-9C21-5662A6ACD5DF?tenantId=9a97c27d-b83e-4694-b353-54bdbf18ab5b&fileType=docx&objectUrl=https%3A%2F%2Fsyddanskuni.sharepoint.com%2Fsites%2F2.Semesterprojekt800%2FDelte%20dokumenter%2FGeneral%2FVejlederaftale.docx&baseUrl=https%3A%2F%2Fsyddanskuni.sharepoint.com%2Fsites%2F2.Semesterprojekt800&serviceName=teams&threadId=19:c55e17a8ccbe42bdb68957403bcfc11b@thread.skype&groupId=13e01329-b8fc-4b07-b786-3e34a2e89c58
