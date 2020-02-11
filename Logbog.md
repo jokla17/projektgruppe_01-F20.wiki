@@ -17,6 +17,11 @@ Logbog for mødet d. 11/02-2020:
 * Kenneth fik derudover også set et allerede implementeret projektrapport skabelon, som kan videreføres gennem hele projektet. 
 * Konkluderende fik gruppens medlemmer samlet alt det væsentlige funktionalitet og beskrevet det i punktform på en tavle, for struktur og mere overskuelighed. 
 
+<img src="https://user-images.githubusercontent.com/54397547/74234737-d09a4800-4ccd-11ea-9234-10e1ac949722.png" width="350">
+
+
+
+
 -------------------------------------------------------------------
 
 Logbog for mødet d. 10/02-2020:
