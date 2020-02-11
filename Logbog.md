@@ -15,7 +15,7 @@ Logbog for mødet d. 11/02-2020:
 * I forbindelse med SCRUM som en agil software proces, kunne vi sagtens bruge det i starten, selvom vi på et given dato vil få det fremlagt af Kenneth.
 * Gruppen fik etableret og lavet et fyldestgørende [projektforslag](https://teams.microsoft.com/l/file/ED46AF84-D982-4E12-AA20-2A38DBA852EE?tenantId=9a97c27d-b83e-4694-b353-54bdbf18ab5b&fileType=docx&objectUrl=https%3A%2F%2Fsyddanskuni.sharepoint.com%2Fsites%2F2.Semesterprojekt800%2FDelte%20dokumenter%2FGeneral%2FProjektforslag.docx&baseUrl=https%3A%2F%2Fsyddanskuni.sharepoint.com%2Fsites%2F2.Semesterprojekt800&serviceName=teams&threadId=19:c55e17a8ccbe42bdb68957403bcfc11b@thread.skype&groupId=13e01329-b8fc-4b07-b786-3e34a2e89c58).
 * Kenneth fik derudover også set et allerede implementeret projektrapport skabelon, som kan videreføres gennem hele projektet. 
-* Konkluderende fik gruppens medlemmer samlet alt det væsentlige funktionalitet og beskrevet det i punktform på en tavle, for struktur og mere overskuelighed. ![billede](https://imgur.com/a/4Clzr7g)
+* Konkluderende fik gruppens medlemmer samlet alt det væsentlige funktionalitet og beskrevet det i punktform på en tavle, for struktur og mere overskuelighed. 
 
 -------------------------------------------------------------------
 
