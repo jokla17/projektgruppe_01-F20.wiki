@@ -1,4 +1,4 @@
-Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal laves til næste gang mht. vejledermøde. 
+Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 
 -------------------------------------------------------------------
 
