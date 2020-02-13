@@ -2,6 +2,11 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 
 -------------------------------------------------------------------
 
+Dagsorden for vejledermøde d. 18/02-2020:
+*
+
+-------------------------------------------------------------------
+
 Dagsorden for vejledermøde d. 11/02-2020:
 * Gensidig præsentation af vejleder og gruppe 
 * Drøftelse af projektet og projektforløbet 
