@@ -3,7 +3,7 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 -------------------------------------------------------------------
 
 Dagsorden for vejledermøde d. 18/02-2020:
-* Drøfte eventuel kommentarer vedr. projekforslaget, samarbejds og vejlederaftale.
+* Drøfte eventuel kommentarer vedr. [projektforslaget](https://teams.microsoft.com/l/file/ED46AF84-D982-4E12-AA20-2A38DBA852EE?tenantId=9a97c27d-b83e-4694-b353-54bdbf18ab5b&fileType=docx&objectUrl=https%3A%2F%2Fsyddanskuni.sharepoint.com%2Fsites%2F2.Semesterprojekt800%2FDelte%20dokumenter%2FGeneral%2FProjektforslag.docx&baseUrl=https%3A%2F%2Fsyddanskuni.sharepoint.com%2Fsites%2F2.Semesterprojekt800&serviceName=teams&threadId=19:c55e17a8ccbe42bdb68957403bcfc11b@thread.skype&groupId=13e01329-b8fc-4b07-b786-3e34a2e89c58), samarbejds og vejlederaftale.
 Er de alle tre godkendte?
 * Springbrættet fra takeoff til inceptions fasen - mere omkring udarbejdelsen af [inceptionsdokument](https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQqf3os/edit). 
 
