@@ -1,4 +1,4 @@
-Skriv logbog herunder - seneste møde øverst. Hvad blev lavet på dagen m.m.
+Skriv logbog herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
 
 Logbog for mødet d. 11/02-2020:
