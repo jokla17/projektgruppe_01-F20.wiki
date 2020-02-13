@@ -4,6 +4,8 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 
 Dagsorden for vejledermøde d. 18/02-2020:
 * Drøfte eventuel kommentarer vedr. projekforslaget, samarbejds og vejlederaftale.
+Er de alle tre godkendte?
+* Springbrættet fra takeoff til inceptions fasen - mere omkring udarbejdelsen af inceptionsdokument. 
 
 -------------------------------------------------------------------
 
