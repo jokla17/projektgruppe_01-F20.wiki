@@ -1,1 +1,1 @@
-n/a
+# [>> Link til Microsoft Teams <<](https://teams.microsoft.com/l/team/19%3ac55e17a8ccbe42bdb68957403bcfc11b%40thread.skype/conversations?groupId=13e01329-b8fc-4b07-b786-3e34a2e89c58&tenantId=9a97c27d-b83e-4694-b353-54bdbf18ab5b)
