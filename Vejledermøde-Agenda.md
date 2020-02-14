@@ -26,7 +26,7 @@ Dagsorden for vejledermøde d. 11/02-2020:
 * Hvordan bruger gruppen Github?
 * Hvordan bruger gruppen Github til skrivning af gruppelogbog, herunder referater
 * Vejledningsmøder 
-* Hvordnår er fristen for at I udsender mødeindkaldelse med dagsorden til vejleder? Gør IO det med link til Github? Er der
+* Hvornår er fristen for at I udsender mødeindkaldelse med dagsorden til vejleder? Gør IO det med link til Github? Er der
 faste punkter på dagsordenen? Hvem skal være ordstyrer? referent? Hvornår skal referatet være færdigt? 
 * Næste møde 
 * Forberedelse 
