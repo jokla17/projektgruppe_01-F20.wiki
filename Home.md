@@ -4,4 +4,4 @@ Herinde findes kodebasen, agendaer, referater og logbøger i relation til 2. sem
 
 Udarbejdet af Jonas, Arem, Emma, Andreas og Tobias.
 
-<img src="https://user-images.githubusercontent.com/54397547/74666642-2a08e800-51a2-11ea-8c13-1add6a5c45bc.png" width="200">
+<img src="https://user-images.githubusercontent.com/54397547/74759521-3318b880-5279-11ea-93a3-37e2456b548a.png" width="300">
