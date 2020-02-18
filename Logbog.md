@@ -1,6 +1,8 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
-
+Logbog for mødet d. 18/02-2020:
+*
+-------------------------------------------------------------------
 Logbog for mødet d. 11/02-2020:
 * Mødtes med vores tildelte vejleder, Kenneth Johnsen for 2. semesterprojekt.
 * Præsenteret alle gruppens 5 medlemmer - Andreas, Arem, Emma, Jonas, og Tobias.
