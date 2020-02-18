@@ -18,6 +18,8 @@ Logbog for mødet d. 18/02-2020:
 
  - Vi skal sende spørgsmålene fredag uden før tv 2 mødet, den 28 februar. 
 
+Logbog:
+ - Om det kan være relevant at kunne oprette en kredittering i tekst tv. Ville det være muligt at lave et kreditteringssystem ved hjælp af tekst tv. 
 
 -------------------------------------------------------------------
 Logbog for mødet d. 11/02-2020:
