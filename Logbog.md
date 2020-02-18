@@ -1,7 +1,24 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
 Logbog for mødet d. 18/02-2020:
-* .
+* Referat:
+ - Kommentar til projektforslag: Svært at skrive en unik ide, allerede bestemt ved casen.
+ - Problemorienteret eller emne orienteret? Stadig problemorienteret da vi finder et problem vi forsøger at løse det.
+ - Brugere i systemet skal kunne flettes sammen og ikke integere sammen.
+ - Vejleder, samarbejdes aftale godkendt og projektforslaget.
+
+ - Inceptionsdokumentet er seperat fra rapporten, men vi kan stadig genbruge ting som problemanalyse i rapporten. Skal være 15-20 sider max.
+ - Vi skal starte med de funktionelle og de ikke-funktionelle krav, use cases diagrammet og gøre det elektronisk.
+ - Starte med use case diagram, også bagefter uddybe det i system kravene.
+ - Samme opbygning med rapport skrivningen som første semester.
+ - Usikker omkring om vi skal lave hovedspørgsmål og underspørgsmål, men de skal ikke besvares i inceptionsdokumenteret men vi kan godt have det med alligevel. 
+ - Hvordan kan man mest effektivt lave krav specifiktionen? De funktionelle krav skal være i use case. Man skal kunne måle de funktionelle krav om hvorvidt det virker.
+ - Klasse diagram som domæne model i requirement, for at få et overblik over hvordan det skal bygges op uden alt for detaljeret. 
+ - Casen er kundens krav, men virksomhedsmøderne kommer til at uddybe de mere specifikke krav. 
+
+ - Vi skal sende spørgsmålene fredag uden før tv 2 mødet, den 28 februar. 
+
+
 -------------------------------------------------------------------
 Logbog for mødet d. 11/02-2020:
 * Mødtes med vores tildelte vejleder, Kenneth Johnsen for 2. semesterprojekt.
