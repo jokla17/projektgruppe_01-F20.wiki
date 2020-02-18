@@ -1,28 +1,33 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
-Logbog for mødet d. 18/02-2020:
-* Referat:
- - Kommentar til projektforslag: Svært at skrive en unik ide, allerede bestemt ved casen.
- - Problemorienteret eller emne orienteret? Stadig problemorienteret da vi finder et problem vi forsøger at løse det.
- - Brugere i systemet skal kunne flettes sammen og ikke integere sammen.
- - Vejleder, samarbejdes aftale godkendt og projektforslaget.
+**Referat og logbog for mødet d. 18/02-2020:**
 
- - Inceptionsdokumentet er seperat fra rapporten, men vi kan stadig genbruge ting som problemanalyse i rapporten. Skal være 15-20 sider max.
- - Vi skal starte med de funktionelle og de ikke-funktionelle krav, use cases diagrammet og gøre det elektronisk.
- - Starte med use case diagram, også bagefter uddybe det i system kravene.
- - Samme opbygning med rapport skrivningen som første semester.
- - Usikker omkring om vi skal lave hovedspørgsmål og underspørgsmål, men de skal ikke besvares i inceptionsdokumenteret men vi kan godt have det med alligevel. 
- - Hvordan kan man mest effektivt lave krav specifiktionen? De funktionelle krav skal være i use case. Man skal kunne måle de funktionelle krav om hvorvidt det virker.
- - Klasse diagram som domæne model i requirement, for at få et overblik over hvordan det skal bygges op uden alt for detaljeret. 
- - Casen er kundens krav, men virksomhedsmøderne kommer til at uddybe de mere specifikke krav. 
+_Referat:_
+* Kommentar til projektforslag: Svært at skrive en unik ide, allerede bestemt ved casen.
+* Problemorienteret eller emne orienteret? Stadig problemorienteret da vi finder et problem vi forsøger at løse det.
+* Brugere i systemet skal kunne flettes sammen og ikke integere sammen.
+* Vejleder, samarbejdes aftale godkendt og projektforslaget.
+* Inceptionsdokumentet er seperat fra rapporten, men vi kan stadig genbruge ting som problemanalyse i rapporten. Skal være 15-20 sider max.
+* Vi skal starte med de funktionelle og de ikke-funktionelle krav, use cases diagrammet og gøre det elektronisk.
+* Starte med use case diagram, også bagefter uddybe det i system kravene.
+* Samme opbygning med rapport skrivningen som første semester.
+* Usikker omkring om vi skal lave hovedspørgsmål og underspørgsmål, men de skal ikke besvares i inceptionsdokumenteret men vi kan godt have det med alligevel. 
+* Hvordan kan man mest effektivt lave krav specifiktionen? De funktionelle krav skal være i use case. Man skal kunne måle de funktionelle krav om hvorvidt det virker.
+* Klasse diagram som domæne model i requirement, for at få et overblik over hvordan det skal bygges op uden alt for detaljeret. 
+* Casen er kundens krav, men virksomhedsmøderne kommer til at uddybe de mere specifikke krav. 
+* Vi skal sende spørgsmålene fredag uden før tv 2 mødet, den 28 februar. 
 
- - Vi skal sende spørgsmålene fredag uden før tv 2 mødet, den 28 februar. 
-
-Logbog:
- - Om det kan være relevant at kunne oprette en kredittering i tekst tv. Ville det være muligt at lave et kreditteringssystem ved hjælp af tekst tv. 
+_Logbog:_
+* Booket lokale til gruppemøde den. 19-02-2020 ved lokale Ø27-608-3 Gr.A kl 09:00.
+* Gruppens Microsoft Teams filer blev inddelt i mapper baseret på semester forløbets faser - takeoff og inceptions faserne.
+* Efter vejledermødet, tog gruppen udgangspunkt i kernedisciplinerne kravhåndtering, analyse, design, implementering og testing. Derved var det oplagt at starte med kravhåndtering ved først at udarbejde en uformel kravspecifikation ud fra TV2's projekt case, skrevet ned i et dokument. 
+* Kravspecifikationen blev dernæst udarbejdet formelt med flere UML use-case diagrammer (brugsmønstre) lavet i draw.io.
+* Milepælsplanen blev opdateret med de sidste datoer. 
+* 19-02-2020 skal der ses på problemanalysen.
+* Relevante spørgsmål til TV2: **1)** Om det kan være relevant at kunne oprette en kreditering i tekst tv. **2)** Ville det være muligt at lave et kredittringessystem ved hjælp af tekst tv. 
 
 -------------------------------------------------------------------
-Logbog for mødet d. 11/02-2020:
+**Referat og logbog for mødet d. 11/02-2020:**
 * Mødtes med vores tildelte vejleder, Kenneth Johnsen for 2. semesterprojekt.
 * Præsenteret alle gruppens 5 medlemmer - Andreas, Arem, Emma, Jonas, og Tobias.
 * Fremover hvis mulig fra resterende grupper, kan gruppens medlemmer reserver et andet lokale som ikke befinder sig i et fællesrum. Hvis gældende, skal vi indformerer hvilket rum det er til Kenneth.
