@@ -3,7 +3,10 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 **Logbog for mødet d. 19/02-2020:**
 
 _Logbog:_
-* N/A
+* Gennemgik først hvad gruppen havde lavet af dokumenter i inceptionsfasen dagen før (18/02/-2020).
+* Åbnede vores allerede lavet skabelon for inceptions dokumentet, og uddelegeret arbejds opgaver til dokumentets afsnit. 
+* Gruppen formåede at lave udkast af flere afsnit, som blev færdig eller delvist færdig. Dette var mht. indledningen og kravspecifikation m.m.
+* Fik dannet udkast af dagsorden, som specificeres før fredag, den pågældende uge. 
 
 -------------------------------------------------------------------
 **Referat og logbog for mødet d. 18/02-2020:**
