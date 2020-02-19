@@ -2,7 +2,13 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 
 -------------------------------------------------------------------
 Dagsorden for vejledermøde d. 25/02-2020:
-* N/A
+* Lokale som gruppen har booket er: Ø27-605-2 (Fra kl 08:00) 
+* Fremvise problemformulering
+* Hvad kunne eksempler på kritiske risici være?
+* Hvilke rammer skal vi afgrænsne os indenfor?
+* Faglige vidensgrundslag?
+* Prioritering? 
+* Processdokumenter?
 
 -------------------------------------------------------------------
 
