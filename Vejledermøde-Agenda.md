@@ -9,7 +9,7 @@ Dagsorden for vejledermøde d. 25/02-2020:
 * Faglige vidensgrundslag?
 * Prioritering? 
 * Processdokumenter?
-
+* Spørgsmål til company meeting
 -------------------------------------------------------------------
 
 Dagsorden for vejledermøde d. 18/02-2020:
