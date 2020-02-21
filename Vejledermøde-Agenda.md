@@ -2,14 +2,15 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 
 -------------------------------------------------------------------
 Dagsorden for vejledermøde d. 25/02-2020:
-* Lokale som gruppen har booket er: Ø27-605-2 (Fra kl 08:00) 
-* Fremvise problemformulering
+* Lokale som gruppen har booket til den kommende vejledermøde er: Ø27-605-2 (Fra kl 08:00) 
+* Fremvise udkast af problemformulering.
 * Hvad kunne eksempler på kritiske risici være?
-* Hvilke rammer skal vi afgrænsne os indenfor?
-* Faglige vidensgrundslag?
-* Prioritering? 
-* Processdokumenter?
-* Spørgsmål til company meeting
+* Hvilke rammer skal vi afgrænse os indenfor mht. krediteringssystemet?
+* Uddybelse af Faglige vidensgrundslags afsnittet i inceptionsdokumentet. Er det fundet viden/teori,
+som har med hensigt i at understøtte projektforløbet? 
+* Uddybelse af prioriterings afsnittet i inceptionsdokumentet.
+* Processdokumenter - link til samarbejds/vejleder kontrakt og belbin gruppeprofil, eller direkte indsat? 
+* Fremlægge spørgsmål til virksomhedsmøde med TV2.
 -------------------------------------------------------------------
 
 Dagsorden for vejledermøde d. 18/02-2020:
