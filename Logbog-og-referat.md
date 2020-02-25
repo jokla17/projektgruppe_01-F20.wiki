@@ -3,7 +3,19 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 **Referat og Logbog for mødet d. 25/02-2020:**
 
 _Referat:_
-* N/A
+* Inceptionsdokument: Vi har nogle lister med use-cases, der skal enten links eller en form for argument til. En lille 
+  afsnit over diagrammet hvor vi fortæller om de krav de lister op i use-casene. Brug gerne metoder til at forklare og 
+  ellers referere til casen fra TV2. (brugerundersøgelse, spørgeskemaundersøgelser, observeringsoplysninger, målinger 
+  osv.)
+* Vi går kun igennem inception og elaboration. Derfor skal vi lave en prototype til TV2, i den forstand at vi arbejder 
+  imod et færdigt produkt som TV2 "burde" kunne bruge. 
+* Der skal stilles spørgsmål til TV2 i forhold til at få rettet problemformuleringen til.
+* Risici er de ting skal kan "synke/stoppe vores skib", det vil sige at de risici der er, er dem der stopper vores 
+  fremgang eller måske "ødelægger" vores program/system.
+* Hvilke rammer skal vi afgrænse os indenfor ifht krediteringssystemet (Spørg TV2, specielle vinkler man kan gå, eller om 
+  det skal være alt i casen) Svært at afgrænse, men nemmere at lægge mere vægt på noget frem for noget andet. 
+* Faglige vidensgrundlag er i dette projekt meget "Database (strukturering), domæne laget med krediteringssystem, regler, 
+  love osv."
 -------------------------------------------------------------------
 **Logbog for mødet d. 19/02-2020:**
 
