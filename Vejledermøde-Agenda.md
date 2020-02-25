@@ -3,6 +3,7 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 -------------------------------------------------------------------
 Dagsorden for vejledermøde d. 25/02-2020:
 * Lokale som gruppen har booket til den kommende vejledermøde er: Ø27-605-2 (Fra kl 08:00) 
+* Vise udkastet af inceptionsdokumentet.
 * Fremvise udkast af problemformulering.
 * Hvad kunne eksempler på kritiske risici være?
 * Hvilke rammer skal vi afgrænse os indenfor mht. krediteringssystemet?
