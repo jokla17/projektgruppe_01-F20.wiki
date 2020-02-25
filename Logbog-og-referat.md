@@ -1,6 +1,6 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
-**Logbog for mødet d. 25/02-2020:**
+**Logbog for gruppemødet d. 25/02-2020:**
 * Gennemgang af inceptionsdokumenten og diverse fejl og mangler.
 * Uddybe og forsætte arbejdet med problemanalysen.
 * Blive enige om gruppens spørgsmål til TV2 på tirsdag.
@@ -12,8 +12,7 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 5. Andreas skal renskrive hans rammer for projektet. 
 6. Afgrænsning, priotering, metoder for elaborationsfasen laves i fællesskab.
 
-
-**Referat for vejledning d. 25/02-2020:**
+**Referat for vejledermødet d. 25/02-2020:**
 * Inceptionsdokument: Vi har nogle lister med use-cases, der skal enten links eller en form for argument til. En lille 
   afsnit over diagrammet hvor vi fortæller om de krav de lister op i use-casene. Brug gerne metoder til at forklare og 
   ellers referere til casen fra TV2. (brugerundersøgelse, spørgeskemaundersøgelser, observeringsoplysninger, målinger 
@@ -29,14 +28,23 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
   love osv."
 * Ud fra vores afgrænsning skal vi prioritere noget til eller fra.
 -------------------------------------------------------------------
-**Logbog for mødet d. 19/02-2020:**
+**Logbog for gruppemødet d. 19/02-2020:**
 * Gennemgik først hvad gruppen havde lavet af dokumenter i inceptionsfasen dagen før (18/02/-2020).
 * Åbnede vores allerede lavet skabelon for inceptions dokumentet, og uddelegeret arbejds opgaver til dokumentets afsnit. 
 * Gruppen formåede at lave udkast af flere afsnit, som blev færdig eller delvist færdig. Dette var mht. indledningen og kravspecifikation m.m.
 * Fik dannet udkast af dagsorden, som specificeres før fredag, den pågældende uge. 
 
 -------------------------------------------------------------------
-**Referat for vejledningmøde d.  18/02-2020:**
+**Logbog for gruppemødet d. 18/02-2020:**
+* Booket lokale til gruppemøde den. 19-02-2020 ved lokale Ø27-608-3 Gr.A kl 09:00.
+* Gruppens Microsoft Teams filer blev inddelt i mapper baseret på semester forløbets faser - takeoff og inceptions faserne.
+* Efter vejledermødet, tog gruppen udgangspunkt i kernedisciplinerne kravhåndtering, analyse, design, implementering og testing. Derved var det oplagt at starte med kravhåndtering ved først at udarbejde en uformel kravspecifikation ud fra TV2's projekt case, skrevet ned i et dokument. 
+* Kravspecifikationen blev dernæst udarbejdet formelt med flere UML use-case diagrammer (brugsmønstre) lavet i draw.io.
+* Milepælsplanen blev opdateret med de sidste datoer. 
+* 19-02-2020 skal der ses på problemanalysen.
+* Relevante spørgsmål til TV2: **1)** Om det kan være relevant at kunne oprette en kreditering i tekst tv. **2)** Ville det være muligt at lave et kredittringessystem ved hjælp af tekst tv. 
+
+**Referat for vejledermødet d.  18/02-2020:**
 * Kommentar til projektforslag: Svært at skrive en unik ide, allerede bestemt ved casen.
 * Problemorienteret eller emne orienteret? Stadig problemorienteret da vi finder et problem vi forsøger at løse det.
 * Brugere i systemet skal kunne flettes sammen og ikke integere sammen.
@@ -50,15 +58,6 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 * Klasse diagram som domæne model i requirement, for at få et overblik over hvordan det skal bygges op uden alt for detaljeret. 
 * Casen er kundens krav, men virksomhedsmøderne kommer til at uddybe de mere specifikke krav. 
 * Vi skal sende spørgsmålene fredag uden før tv 2 mødet, den 28 februar. 
-
-**Logbog for mødet d. 18/02-2020:**
-* Booket lokale til gruppemøde den. 19-02-2020 ved lokale Ø27-608-3 Gr.A kl 09:00.
-* Gruppens Microsoft Teams filer blev inddelt i mapper baseret på semester forløbets faser - takeoff og inceptions faserne.
-* Efter vejledermødet, tog gruppen udgangspunkt i kernedisciplinerne kravhåndtering, analyse, design, implementering og testing. Derved var det oplagt at starte med kravhåndtering ved først at udarbejde en uformel kravspecifikation ud fra TV2's projekt case, skrevet ned i et dokument. 
-* Kravspecifikationen blev dernæst udarbejdet formelt med flere UML use-case diagrammer (brugsmønstre) lavet i draw.io.
-* Milepælsplanen blev opdateret med de sidste datoer. 
-* 19-02-2020 skal der ses på problemanalysen.
-* Relevante spørgsmål til TV2: **1)** Om det kan være relevant at kunne oprette en kreditering i tekst tv. **2)** Ville det være muligt at lave et kredittringessystem ved hjælp af tekst tv. 
 
 -------------------------------------------------------------------
 **Referat og logbog for mødet d. 11/02-2020:**
@@ -79,12 +78,9 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 
 <img src="https://user-images.githubusercontent.com/54397547/74234737-d09a4800-4ccd-11ea-9234-10e1ac949722.png" width="350">
 
-
-
-
 -------------------------------------------------------------------
 
-Logbog for mødet d. 10/02-2020:
+**Logbog for gruppemødet d. 10/02-2020:**
 * Så på mål under take off fasen. 
 * Færdiggjorde gruppe og vejleder aftalen.
 * Færdiggjorde belbin team circle profil. 
