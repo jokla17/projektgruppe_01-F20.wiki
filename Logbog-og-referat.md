@@ -4,7 +4,7 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 * Gennemgang af inceptionsdokumenten og diverse fejl og mangler.
 * Uddybe og forsætte arbejdet med problemanalysen.
 * Lave nye deadlines for del mål.
-* Skrive virksomhedspørgsmålene til TV2 på tirsdag.
+* Blive enige om gruppens spørgsmål til TV2 på tirsdag.
 
 
 **Referat for vejledning d. 25/02-2020:**
