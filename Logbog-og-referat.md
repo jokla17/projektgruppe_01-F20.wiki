@@ -16,6 +16,7 @@ _Referat:_
   det skal være alt i casen) Svært at afgrænse, men nemmere at lægge mere vægt på noget frem for noget andet. 
 * Faglige vidensgrundlag er i dette projekt meget "Database (strukturering), domæne laget med krediteringssystem, regler, 
   love osv."
+* Ud fra vores afgrænsning skal vi prioritere noget til eller fra.
 -------------------------------------------------------------------
 **Logbog for mødet d. 19/02-2020:**
 
