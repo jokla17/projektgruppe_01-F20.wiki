@@ -1,7 +1,7 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 
 -------------------------------------------------------------------
-Dagsorden for vejledermøde d. 25/02-2020:
+**Dagsorden for vejledermøde d. 25/02-2020:**
 * Lokale som gruppen har booket til den kommende vejledermøde er: Ø27-605-2 (Fra kl 08:00) 
 * Vise udkastet af inceptionsdokumentet.
 * Fremvise udkast af problemformulering.
@@ -14,7 +14,7 @@ som har med hensigt i at understøtte projektforløbet?
 * Fremlægge spørgsmål til virksomhedsmøde med TV2.
 -------------------------------------------------------------------
 
-Dagsorden for vejledermøde d. 18/02-2020:
+**Dagsorden for vejledermøde d. 18/02-2020:**
 * Lokale som gruppen har booket er: Ø27-507a-2 (Fra kl 08:00) - gruppen mødes der istedet for fællesrummet reserveret til os. 
 * Drøfte eventuel kommentarer vedr. projektforslaget, samarbejds og vejlederaftale.
 Er de alle tre godkendte?
@@ -29,7 +29,7 @@ dannes hoved og underspørgsmål, som besvarer problemstillingen?
 
 -------------------------------------------------------------------
 
-Dagsorden for vejledermøde d. 11/02-2020:
+**Dagsorden for vejledermøde d. 11/02-2020:**
 * Gensidig præsentation af vejleder og gruppe 
 * Drøftelse af projektet og projektforløbet 
 * Fremlæg 
