@@ -3,8 +3,14 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 **Logbog for mødet d. 25/02-2020:**
 * Gennemgang af inceptionsdokumenten og diverse fejl og mangler.
 * Uddybe og forsætte arbejdet med problemanalysen.
-* Lave nye deadlines for del mål.
 * Blive enige om gruppens spørgsmål til TV2 på tirsdag.
+*  Lave nye deadlines for inceptionsdokument: 
+1. Emma skal lave beskrivelse af brugsmønstre diagrammet mht. brugsmønstrene. 
+2. Jonas laver kritisk risci. 
+3. Wahid udarbejder resten af problemanalysen samt fagligvidensgrundlag (Fjern den nederste oval på brugsmønster diagrammet)
+4. Arem skal reducere og renskrive baggrund for projektet - ansvar for at linke til logbogen under resurser. 
+5. Andreas skal renskrive hans rammer for projektet. 
+6. Afgrænsning, priotering, metoder for elaborationsfasen laves i fællesskab.
 
 
 **Referat for vejledning d. 25/02-2020:**
