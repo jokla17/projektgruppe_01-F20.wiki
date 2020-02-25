@@ -1,10 +1,13 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
-**Logbog 
+**Logbog for mødet d. 25/02-2020:**
+*Gennemgang af inceptionsdokumenten og diverse fejl og mangler.
+*Uddybe og forsætte arbejdet med problemanalysen.
+*Lave nye deadlines for del mål.
+*Skrive virksomhedspørgsmålene til TV2 på tirsdag.
+
 
 **Referat for vejledning d. 25/02-2020:**
-
-_Referat:_
 * Inceptionsdokument: Vi har nogle lister med use-cases, der skal enten links eller en form for argument til. En lille 
   afsnit over diagrammet hvor vi fortæller om de krav de lister op i use-casene. Brug gerne metoder til at forklare og 
   ellers referere til casen fra TV2. (brugerundersøgelse, spørgeskemaundersøgelser, observeringsoplysninger, målinger 
@@ -21,8 +24,6 @@ _Referat:_
 * Ud fra vores afgrænsning skal vi prioritere noget til eller fra.
 -------------------------------------------------------------------
 **Logbog for mødet d. 19/02-2020:**
-
-_Logbog:_
 * Gennemgik først hvad gruppen havde lavet af dokumenter i inceptionsfasen dagen før (18/02/-2020).
 * Åbnede vores allerede lavet skabelon for inceptions dokumentet, og uddelegeret arbejds opgaver til dokumentets afsnit. 
 * Gruppen formåede at lave udkast af flere afsnit, som blev færdig eller delvist færdig. Dette var mht. indledningen og kravspecifikation m.m.
@@ -30,8 +31,6 @@ _Logbog:_
 
 -------------------------------------------------------------------
 **Referat for vejledningmøde d.  18/02-2020:**
-
-_Referat:_
 * Kommentar til projektforslag: Svært at skrive en unik ide, allerede bestemt ved casen.
 * Problemorienteret eller emne orienteret? Stadig problemorienteret da vi finder et problem vi forsøger at løse det.
 * Brugere i systemet skal kunne flettes sammen og ikke integere sammen.
@@ -46,7 +45,7 @@ _Referat:_
 * Casen er kundens krav, men virksomhedsmøderne kommer til at uddybe de mere specifikke krav. 
 * Vi skal sende spørgsmålene fredag uden før tv 2 mødet, den 28 februar. 
 
-_Logbog for gruppearbejde:_
+**Logbog for mødet d. 18/02-2020:**
 * Booket lokale til gruppemøde den. 19-02-2020 ved lokale Ø27-608-3 Gr.A kl 09:00.
 * Gruppens Microsoft Teams filer blev inddelt i mapper baseret på semester forløbets faser - takeoff og inceptions faserne.
 * Efter vejledermødet, tog gruppen udgangspunkt i kernedisciplinerne kravhåndtering, analyse, design, implementering og testing. Derved var det oplagt at starte med kravhåndtering ved først at udarbejde en uformel kravspecifikation ud fra TV2's projekt case, skrevet ned i et dokument. 
