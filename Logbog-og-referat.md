@@ -1,5 +1,10 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
+**Referat og Logbog for mødet d. 25/02-2020:**
+
+_Referat:_
+* 
+-------------------------------------------------------------------
 **Logbog for mødet d. 19/02-2020:**
 
 _Logbog:_
