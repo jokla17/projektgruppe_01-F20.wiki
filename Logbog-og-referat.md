@@ -1,6 +1,8 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
-**Referat og Logbog for mødet d. 25/02-2020:**
+**Logbog 
+
+**Referat for vejledning d. 25/02-2020:**
 
 _Referat:_
 * Inceptionsdokument: Vi har nogle lister med use-cases, der skal enten links eller en form for argument til. En lille 
@@ -27,7 +29,7 @@ _Logbog:_
 * Fik dannet udkast af dagsorden, som specificeres før fredag, den pågældende uge. 
 
 -------------------------------------------------------------------
-**Referat og logbog for mødet d. 18/02-2020:**
+**Referat for vejledningmøde d.  18/02-2020:**
 
 _Referat:_
 * Kommentar til projektforslag: Svært at skrive en unik ide, allerede bestemt ved casen.
@@ -44,7 +46,7 @@ _Referat:_
 * Casen er kundens krav, men virksomhedsmøderne kommer til at uddybe de mere specifikke krav. 
 * Vi skal sende spørgsmålene fredag uden før tv 2 mødet, den 28 februar. 
 
-_Logbog:_
+_Logbog for gruppearbejde:_
 * Booket lokale til gruppemøde den. 19-02-2020 ved lokale Ø27-608-3 Gr.A kl 09:00.
 * Gruppens Microsoft Teams filer blev inddelt i mapper baseret på semester forløbets faser - takeoff og inceptions faserne.
 * Efter vejledermødet, tog gruppen udgangspunkt i kernedisciplinerne kravhåndtering, analyse, design, implementering og testing. Derved var det oplagt at starte med kravhåndtering ved først at udarbejde en uformel kravspecifikation ud fra TV2's projekt case, skrevet ned i et dokument. 
