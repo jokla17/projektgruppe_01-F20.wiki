@@ -1,6 +1,11 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 
 -------------------------------------------------------------------
+**Dagsorden for gruppemøde d. 25/02-2020:**
+* Fremlæg det som gruppen har haft som deadlines af inceptionsdokumentet. 
+* Lav/udkast af det sidste i dokumentet afgrænsning, priortering, metode i elaborationsfasen.  
+
+-------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 25/02-2020:**
 * Lokale som gruppen har booket til den kommende vejledermøde er: Ø27-605-2 (Fra kl 08:00) 
 * Vise udkastet af inceptionsdokumentet.
