@@ -3,6 +3,8 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 **Logbog for gruppemødet d. 25/02-2020:**
 * Gennemgang af inceptionsdokumenten og diverse fejl og mangler.
 * Uddybe og forsætte arbejdet med problemanalysen.
+* Gennemgå referatet af virksomheds-mødet, og lig det i inceptionsdokumentet. 
+* Ændre samarbejdsaftalens retningslinjer til programmering. 
 * Blive enige om gruppens spørgsmål til TV2 på tirsdag.
 *  Lave nye deadlines for inceptionsdokument: 
 1. Emma skal lave beskrivelse af brugsmønstre diagrammet mht. brugsmønstrene. 
