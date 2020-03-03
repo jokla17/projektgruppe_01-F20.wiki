@@ -5,7 +5,8 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 * Evaluere hvad gruppen har forberedt hjemmefra til inceptionsdokumentet.
 * Gennemgang af hvad der mangler at blive arbejdet på. 
 * Diskutere eventuelle supplerende spørgsmål til TV2 virksomhedsmødet.
-
+* Fra 12-15:
+*
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 25/02-2020:**
 * Gennemgang af inceptionsdokumenten og diverse fejl og mangler.
