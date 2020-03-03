@@ -4,7 +4,7 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 * Fra 8-10:
 * Evaluerede først hvad gruppen havde forberedt hjemmefra til inceptionsdokumentet.
 * Gennemgang af hvad der mangler at blive arbejdet på. 
-* Diskutere eventuelle supplerende spørgsmål til TV2 virksomhedsmødet.
+* Diskutere eventuelle supplerende spørgsmål inden TV2 virksomhedsmødet fra 10-12.
 * Fra 12-15:
 * Arbejde på afgræsning afsnittet.
 * Arbejde på metode afsnittet.
