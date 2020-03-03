@@ -1,4 +1,10 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
+-------------------------------------------------------------------
+**Dagsorden for vejledermøde d. 10/03-2020:**
+* Gruppen har booket lokale: **Ø27-609b-3** til vejledermødet fra kl 08:00.
+* Fremlæg gruppens nuværende inceptionsdokumentet. 
+* Høre om de ændringer og/eller tilføjelse som gruppen skal bidrage inceptionsdokumentet med. 
+* Mulig reducering af afsnit - tekst og/eller tabeller i bilag.
 
 -------------------------------------------------------------------
 **Dagsorden for gruppemøde d. 03/03-2020:**
