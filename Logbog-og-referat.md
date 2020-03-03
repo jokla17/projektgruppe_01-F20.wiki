@@ -2,7 +2,7 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 03/03-2020:**
 * Fra 8-10:
-* Evaluere hvad gruppen har forberedt hjemmefra til inceptionsdokumentet.
+* Evaluerede først hvad gruppen havde forberedt hjemmefra til inceptionsdokumentet.
 * Gennemgang af hvad der mangler at blive arbejdet på. 
 * Diskutere eventuelle supplerende spørgsmål til TV2 virksomhedsmødet.
 * Fra 12-15:
@@ -13,9 +13,9 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 25/02-2020:**
-* Gennemgang af inceptionsdokumenten og diverse fejl og mangler.
-* Uddybe og forsætte arbejdet med problemanalysen.
-* Gennemgå referatet af virksomhedsmødet, og lig det i inceptionsdokumentet. 
+* Gennemgik først inceptionsdokumenten og identificer diverse fejl og mangler.
+* Uddybelse og forsættelse af arbejdet med problemanalysen.
+* Gennemgik referatet af virksomhedsmødet, og lagde det i inceptionsdokumentet. 
 * Ændre samarbejdsaftalens retningslinjer til programmering. 
 * Blive enige om gruppens spørgsmål til TV2 på tirsdag.
 *  Lave nye deadlines for inceptionsdokument: 
