@@ -9,6 +9,10 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 * Fra 12-15:
 
 
+**Logbog for gruppemødet d. 25/02-2020:**
+* Gennemgang af inceptionsdokumenten og diverse fejl og mangler.
+* Uddybe og forsætte arbejdet med problemanalysen.
+* Gennemgå referatet af virksomhedsmødet, og lig det i inceptionsdokumentet. 
 
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 25/02-2020:**
