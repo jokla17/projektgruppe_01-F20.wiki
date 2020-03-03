@@ -2,6 +2,7 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 10/03-2020:**
 * Gruppen har booket lokale (**Ø27-609b-3**) til vejledermødet fra kl 08:00.
+* Påpeg ændringen af 'Retningslinjer i programmering' fra brug af NetBeans til IntelliJ. 
 * Fremlæg gruppens nuværende problemformulering og inceptionsdokumentet som helhed.
 * Høre om de ændringer og/eller tilføjelse som gruppen skal bidrage inceptionsdokumentet med. 
 * Mulig reducering af afsnit - tekst og/eller tabeller i bilag.
