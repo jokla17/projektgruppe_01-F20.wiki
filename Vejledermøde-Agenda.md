@@ -10,6 +10,10 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 * Skal posteren til postersession bygges på skabelonen på 1. semester?
 * Skal alle afsnit (reduceret selvfølgelig) være en del af posteren, eller er det helst specifikke afsnit.
 * Sidst, der nævnes i elaborationsfasen, at en tynd implementering af systemet skal fremgå. Hvornår er det passende i dette projekt?
+Spørgsmål: 
+1. Vil det give mening at have en product owner, som er en slags adminstator for alle (selv systemsadminstatorene), Her tænker vi hvem der skal oprette bl.a. den første adminstator i systemet?
+2. Hvilken type krav er søgefunktionen og adgangskontrollen?
+3. Hvordan forventes det at EPG skal bruges/indgå i projektet/programmet?
 
 -------------------------------------------------------------------
 **Dagsorden for gruppemøde d. 03/03-2020:**
