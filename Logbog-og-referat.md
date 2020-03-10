@@ -1,7 +1,28 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 10/03-2020:**
-* N/A
+* Lavede det sidste i inceptionsdokumentet bl.a. resurser og konklusionen. 
+* Derudover er der blevet rettet nummerings hierarki ift. brugsmønstrene mht. funktionelle og ikke-funktionelle krav.
+* Samtidig er posteren færdiggjort for postersession - dette gjaldt alle de væsentlige afsnit i inceptionsdokumentet. 
+* Der blev booket lokale fra kl 10:15 til 12:00 til efter postersession.
+
+**Referat for vejledermødet d. 10/03-2020:**
+* Autentificeringssystem - evt ekstra spørgsmål som underspørgsmål (login - rettigheder)
+* Underspørgsmål må gerne være noget man undrer sig over inden man kan løse det hele
+* Problemformuleringen er den endelige
+* Til og med konklusion "tæller" som sider. Procesdokumenter er en slags bilag. 
+* Resurser/arbejdsindsats er normalt tænkt til "hvad skal vi bruge til at løse det her". I virkeligheden skal vi bare brug vores tid, så vi kan skrive lidt om at vi er så og så mange medlemmer og vi har afsat så meget tid I de forskellige faser og bruger så og så mange timer på de her dage hver uge.
+* Vi kan skrive at undervisningen slutter lidt før eksamen
+* Formålet med incenptionsfasen er at afklare om vi overhovedet kan løse problemet. Kan det betale sig at gå I gang? Er det teknisk muligt? Har vi afklaret om det kan lade sig gøre, har vi fundet alle de ting vi skal bruge osv
+* Posteren må gerne indeholde emner som vi er I tvivl om. Det skal gerne komme hele vejen rundt og så fokusere på de ting vi vil have feedback på.
+* Vi må gerne fjerne konklusion fra poster
+* De to krav er funktionelle krav
+* Begræns EPG indtil vi finder ud af at vi har ekstra tid. 
+* Stor database et sted I TV2 - der ligger alt vedr. programmer, sendetider, krediteringer, opsummering osv. Af og til køres en eksport som laver XML filer. De XML filer bliver brugt I krediteringssystemet. Brug kun energi hvis vi har tid til det.
+* Sekundær vs. primær aktør betragtes normalt I hver enkelt use-case. 
+* Vi kunne godt skrive I inceptionsdokumentet at vi har valgt disse krav, men de her krav er vi I tvivl om hvad er.
+* Vi kunne spørge om krav funktionel/ikke-funktionel til postersession.
+* Fastsæt nummerering I krav/prioritering. Nummerér I alle tabeller og sørg for at det er consistent. Det giver et bedre overblik igennem dokumentet.
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 03/03-2020:**
 * Fra 8-10:
