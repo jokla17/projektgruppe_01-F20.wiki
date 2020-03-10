@@ -5,6 +5,7 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 * Derudover er der blevet rettet nummerings hierarki ift. brugsmønstrene mht. funktionelle og ikke-funktionelle krav.
 * Samtidig er posteren færdiggjort for postersession - dette gjaldt alle de væsentlige afsnit i inceptionsdokumentet. 
 * Der blev booket lokale fra kl 12:00 til 16:00 til efter postersession: Ø28-508-2.
+* Få feedback fra Kenneth Johnsen omkring inceptionsdokumentet. 
 
 **Referat for vejledermødet d. 10/03-2020:**
 * Autentificeringssystem - evt ekstra spørgsmål som underspørgsmål (login - rettigheder)
