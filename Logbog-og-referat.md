@@ -1,5 +1,8 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
+**Logbog for gruppemødet d. 10/03-2020:**
+* N/A
+-------------------------------------------------------------------
 **Logbog for gruppemødet d. 03/03-2020:**
 * Fra 8-10:
 * Evaluerede først hvad gruppen havde forberedt hjemmefra til inceptionsdokumentet.
