@@ -1,5 +1,12 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 -------------------------------------------------------------------
+**Dagsorden for vejledermøde d. 17/03-2020:**
+* Gruppen havde booket lokale (**Ø28-508-2**) til efter postersession, men det er desværre ikke gældende efter corona virus.
+* Gruppen vil afholde gruppemøde tirsdag den 17/03-2020, dog over Discord. 
+* **Mandag den 16. marts senest kl 18 via blackboard**, skal vores egen inceptionsdokument afleveres til review.
+* **Tirsdag den 17 marts (gruppemødet)** skal reviewet af en anden gruppes inceptionsdokument gennemføres. 
+* Efter reviewet retter gruppen deres egen inceptionsdokument og afleverer det **fredag ​​den 20. marts som planlagt.**
+-------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 10/03-2020:**
 * Gruppen har booket lokale (**Ø27-609b-3**) til vejledermødet fra kl 08:00.
 * Påpeg ændringen af 'Retningslinjer i programmering' fra brug af NetBeans til IntelliJ, i samarbejdsaftalen. 
