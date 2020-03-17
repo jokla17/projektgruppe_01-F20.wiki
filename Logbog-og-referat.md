@@ -1,5 +1,13 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
+**Logbog for gruppemødet d. 17/03-2020:**
+* Grunden coronavirus, måtte gruppen arbejde under andre omstændigheder bl.a. Discord og Messenger.
+* Meningen var at gruppen skulle mødes fysisk til postersession, for at fremlægge og diskutere hinandens inceptionsdokumenter, men det blev omdannet til peer-to-peer review mellem vores tildelte vejleders grupper. 
+Her blev to tilfældigt valgt i hver gruppe (heraf Emma for gruppe 04, og Wahid for gruppe 07) til at review andre grupper, med efterfølgende tilsending til de enkelte gruppe medlemmer i producentgruppen. Samtidig skulle de resterende medlemmer
+(Jonas, Andreas og Arem) få overblik over de review gruppen fik - med videre diskussion over Discord. 
+* Grundet inceptionsdokumentets allerede høje færdiggørelses grad, blev alle gruppens medlemmer enige om at mødes fredag
+den 20/03-2020 noget tid før afleveringen den pågældende dag, for at rette de sidste ændringer til. 
+-------------------------------------------------------------------
 **Logbog for gruppemødet d. 10/03-2020:**
 * Lavede det sidste i inceptionsdokumentet bl.a. resurser og konklusionen. 
 * Derudover er der blevet rettet nummerings hierarki ift. brugsmønstrene mht. funktionelle og ikke-funktionelle krav.
