@@ -3,6 +3,7 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 **Dagsorden for gruppemøde (mulig vejledermøde) d. 24/03-2020:**
 * Grundet coronavirus og den midlertidlige karantæne, foregår gruppemødet endnu engang på Discord.
 * Fredag den 20-03-2020 blev den endelige inceptionsdokument afleveret til bedømmelse, rettet til udfra feedback. 
+* Påbegyndelse på elaborationsfasen (Link under assignments på GSE)
 * Fokus vil ligge i at udarbejde funktionelle/ikke-funktionelle krav for TA1 i MCPS faget.
 * Tilsvarende hvis muligt, kikkes der lidt på metodevalg for elaborationsfasen. 
 * Påbegyndelse på at inddrage noget i rapporten baseret på inceptionsdokumentet m.m.
