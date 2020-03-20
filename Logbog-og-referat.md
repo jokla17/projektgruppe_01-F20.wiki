@@ -1,5 +1,9 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
+**Logbog for gruppemødet d. 20/03-2020:**
+* Efter reviews af inceptionsdokumentet, rettede gruppen de eventuelle fejl og mangler til på dokumentet.
+
+-------------------------------------------------------------------
 **Logbog for gruppemødet d. 17/03-2020:**
 * Grunden coronavirus, måtte gruppen arbejde under andre omstændigheder bl.a. Discord og Messenger.
 * Meningen var at gruppen skulle mødes fysisk til postersession, for at fremlægge og diskutere hinandens inceptionsdokumenter, men det blev omdannet til peer-to-peer review mellem vores tildelte vejleders grupper. 
