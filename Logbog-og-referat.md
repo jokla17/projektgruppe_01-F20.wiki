@@ -1,5 +1,35 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
+**Logbog for gruppemødet d. 24/03-2020:**
+* 
+
+**Referat for vejledermødet d. 24/03-2020:**
+* Grundet coronavirus måtte gruppen mødes med vejleder over microsoft teams.
+* Dagen idag bruges til alle grupper samles for at få vejledning omkring SCRUM - gør brug af powerpointen hans powerpoint.
+* Svært at komme igang med koden når vi ikke kan mødes og lave det sammen.
+* Ændringer i de andre fag giver bekymring i forhold til at det påvirker vores projekt.
+* Mødet på fredag kommer til at handle om det cyber-physical aspekt at projektet.
+* Tidsplanen: Execution fasen, hovedpunktet er omkring Scrum. Iteration 1 og 2 er meget de samme selvom det ikke ser sådan ud. VI har flere projektdage i 2. iteration så det passer.
+Godt at komme godt fra start i iteration 1 med en god arkitektur så det er lettere at videre udvikle.
+* An introduction to Scrum:
+* Scrum er en agil process, arbejder i sprints eller iterationer. Kunden bestemmer hvad der er vigtigt, teams organiserer sig selv. Når et sprint er slut, så fremviser man work. Formålet med sprint er man hele tiden kan vise hvor langt man er. 
+* Engang i 90'erne samlede programmerører og de har angivet nogle værdier på individer og interaktionen i stedet for processer og værktøjer. osv
+* Når man kører scrum så kører man i sprints, typisk fra 1-2 til 2-4 uger. Vores første iteration er på 5 og næste på 3. Først tager man alle sine krav fra inceptions, det vil være vores produktbacklog. Helt klassisk er en sprint backlog bare små gule sider med opgaver på, fx en lille to do list. 
+* Product backlog er alt vi skal nå at lave inden vi er færdige, så skriver man ned hvor lang tid man tror de forskellige opgaver vil tage. Så tager men de opgaver man tror man kan nå på en sprint og så har man forhåbenligt et del produkt man kan fremvise kunden efter sprinten.
+* Daily Scrum meeting med specialle regler for hvordan det foregår, man siger hvad mna har lavet igår, hvad man skal lave idag, hvilke forhindringer man evt kan have osv, og så går den videre til næste persons plan.
+* I den her iteration, laver man lidt krav, lidt analyse, lidt design, lidt test. Lidt et mini vandfald inde i en iteration. 
+* Rollerne: Productownerne er ham med kontakten til kunden og det overordnede ansvar for produktet og er en ekstern, scrummasteren har styr på at man overholder alle tingene og er intern i gruppen og sørger for at teammedlemmerne udfører deres arbejde, resten er teammedlemmer. 
+* Ceremonier: Planlægger sit sprint, kigger på backloggen og sørger for at den er prioriteret og sætter et mål, og giver et bud på hvor lang tid det tager at udvikle. (kun et estimat) .
+* Daily scrum møder for at høre hvordan projektet går. Hvert teammedlem svarer kun på 3 spørgsmål: Hvad gjorde man igår, hvad gør man idag og er der nogle forhindringer?
+* Efter sprint skal man køre sprint review hvor man inviterer kunden inden og har en demo omkring det. Efter første iteration skal vi vise frem hvad vi har nået i første sprint for de andre grupper.
+* Sprint retrospective efter sprint hvor man reflekterer over hvad der har været godt osv, kun for teamet og uden kunden. Man kan gøre brug af små "lege", fx start stop og continue doing med små sedler på et whiteboard med de ting man laver og hvad der er godt og hvad der er dårligt.
+* Man tager opgaver fremfor at få tildelt opgaver, man justerer estimatet til efterhånden som man arbejder på det.
+
+* I forhold til brugsmønsterrealisering: Vi behøver ikke lave system operationer kontrakter og system operationer sekvensdiagrammer som udgangspunkt? Kun sekvensdiagrammer og klassediagrammer vi kan videre udvikle.
+
+
+
+-------------------------------------------------------------------
 **Logbog for gruppemødet d. 20/03-2020:**
 * Efter reviews af inceptionsdokumentet, rettede gruppen de eventuelle fejl og mangler til på dokumentet.
 
