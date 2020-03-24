@@ -2,11 +2,7 @@ Referat:
 Emma, Wahid, Arem, Andreas, Jonas
 
 Logbog:
-Jonas
-Arem
-Wahid
-Arem
-Andreas
+Jonas, Arem, Wahid, Emma, Andreas
 
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
