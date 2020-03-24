@@ -1,7 +1,7 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 24/03-2020:**
-* **Product owner: ** Jonas, **Scrum Master: ** Arem, **Team medlemmer: ** Andreas, Emma og Wahid (Dette er dog abstrakt, og alle har ligeværdig ansvarlighed.
+* Product owner: Jonas, Scrum Master: Arem, Team medlemmer: Andreas, Emma og Wahid (Dette er dog abstrakt, og alle har ligeværdig ansvarlighed.
 
 **Referat for vejledermødet d. 24/03-2020:**
 * Grundet coronavirus måtte gruppen mødes med vejleder over microsoft teams.
