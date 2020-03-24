@@ -1,9 +1,5 @@
 Referat:
-Emma
-Wahid
-Arem
-Andreas
-Jonas
+Emma, Wahid, Arem, Andreas, Jonas
 
 Logbog:
 Jonas
