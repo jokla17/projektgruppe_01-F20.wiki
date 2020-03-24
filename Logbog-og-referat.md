@@ -8,6 +8,11 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 24/03-2020:**
 * Product owner: Jonas, Scrum Master: Arem, Team medlemmer: Andreas, Emma og Wahid (Dette er dog abstrakt, og alle har ligeværdig ansvarlighed.
+* Elaborationsfasen er drøftet ift. arbejdsprocesser, milepæle og forventninger til fasen.
+* Gruppen har lavet alle relevante funktionelle krav til detaljerede brugsmønstre til brug i analysefasen af elaborationen
+* Der er oprettet et skema til klassekandidater og udført noun-analyse på de detaljerede brugsmønstre
+* Der er uddelegeret roller til SCRUM-møder. Det blev besluttet at faste roller var at foretrække.
+* Gruppen besluttede at mødes igen fredag d. 27/03-2020 kl 12:00 for at fortsætte arbejdet.
 
 **Referat for vejledermødet d. 24/03-2020:**
 * Grundet coronavirus måtte gruppen mødes med vejleder over microsoft teams.
