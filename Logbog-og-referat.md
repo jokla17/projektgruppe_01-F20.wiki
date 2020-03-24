@@ -1,3 +1,17 @@
+Referat:
+Emma
+Wahid
+Arem
+Andreas
+Jonas
+
+Logbog:
+Jonas
+Arem
+Wahid
+Arem
+Andreas
+
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 24/03-2020:**
