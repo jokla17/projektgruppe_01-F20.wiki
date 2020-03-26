@@ -1,8 +1,8 @@
-Referat:
-Emma, Wahid, Arem, Andreas, Jonas
+Roller for referat skrivning:
+**Emma**, Wahid, Arem, Andreas, Jonas
 
-Logbog:
-Jonas, Arem, Wahid, Emma, Andreas
+Roller for logbog skrivning:
+**Jonas**, Arem, Wahid, Emma, Andreas
 
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
