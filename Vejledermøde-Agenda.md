@@ -2,7 +2,7 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 31/03-2020:**
 * Mht. projektrapport skabelonen fra 1. semester, hvordan skal inceptionsdokumentet vedlægges og skal der bl.a. dannes en ny indledning for rapporten? 
-* Kort præsentation over hvad vi opnået til den "virtuelle" online video fra TV2 sidste fredag - og de spørgsmål som gruppen har spurgt.
+* Kort opsummering over den "virtuelle" online video fra TV2 sidste fredag - og de spørgsmål som gruppen har spurgt.
 * Sidste uge lavede vi resterende detaljeret beskrivelser af vores brugsmønstre, noun/verb analyse for at finde klasse, attributter og metode valg og skal nu lave sekvens diagrammer og indledende klasse diagrammer - vil programmering allerede nu være gældende?
 -------------------------------------------------------------------
 **Dagsorden for gruppemøde (mulig vejledermøde) d. 24/03-2020:**
