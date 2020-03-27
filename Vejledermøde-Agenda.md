@@ -6,6 +6,7 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 * Sidste uge lavede vi resterende detaljeret beskrivelser af vores brugsmønstre, noun/verb analyse for at finde klasse, attributter og metode valg og skal nu lave sekvens diagrammer og indledende klasse diagrammer - vil programmering allerede nu være gældende?
 * Vis klassekandidatskemaet.
 * En producent - skal vi håndterer det som én enkelt person eller et firma? 
+* Hvordan skal vi håndterer alle de mange attributter givet til en kreditering?
 -------------------------------------------------------------------
 **Dagsorden for gruppemøde (mulig vejledermøde) d. 24/03-2020:**
 * Grundet coronavirus og den midlertidlige karantæne, foregår gruppemødet endnu engang på Discord og Microsoft Teams.
