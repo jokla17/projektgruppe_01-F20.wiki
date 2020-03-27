@@ -6,6 +6,13 @@ Roller for logbog skrivning:
 
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
+**Logbog for gruppemødet d. 27/03-2020:**
+* Der blev viderearbejdet med klassekandidaterne, hvor gruppen drøftede hvilke attributter hver klasse skulle indeholde, 
+  samt nogle kommentare til hver klasse.
+* Gruppen regner med at færdiggøre klassekandidaterne til næstegang, hvorefter gruppen vil snakke om at udarbejde nogle 
+  sekvensdiagrammer.
+* Gruppen mødes igen tirsdag d. 31/03-2020 kl 8.00 til vejledermøde. 
+-------------------------------------------------------------------
 **Logbog for gruppemødet d. 24/03-2020:**
 * Product owner: Jonas, Scrum Master: Arem, Team medlemmer: Andreas, Emma og Wahid (Dette er dog abstrakt, og alle har ligeværdig ansvarlighed.
 * Elaborationsfasen er drøftet ift. arbejdsprocesser, milepæle og forventninger til fasen.
