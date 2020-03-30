@@ -2,11 +2,12 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 31/03-2020:**
 * Mht. projektrapport skabelonen fra 1. semester, hvordan skal inceptionsdokumentet vedlægges og skal der bl.a. dannes en ny indledning for rapporten? 
-* Kort opsummering over den "virtuelle" online video fra TV2 sidste fredag - og de spørgsmål som gruppen har spurgt.
+* Lone havde meget fokus på implementering ift. til semesterprojektet igår til GSE forelæsning, og at vi allerede nu skal lave en komplet UML design klasse. Den skal være så specifik som muligt, således der kan implementeres meget snarest. 
 * Sidste uge lavede vi resterende detaljeret beskrivelser af vores brugsmønstre, noun/verb analyse for at finde klasse, attributter og metode valg og skal nu lave sekvens diagrammer og indledende klasse diagrammer - vil programmering allerede nu være gældende?
 * Vis klassekandidatskemaet.
 * En producent - skal vi håndterer det som én enkelt person eller et firma? 
 * Hvordan skal vi håndterer alle de mange attributter givet til en kreditering?
+* Kort opsummering over den "virtuelle" online video fra TV2 sidste fredag - og de spørgsmål som gruppen har spurgt.
 -------------------------------------------------------------------
 **Dagsorden for gruppemøde (mulig vejledermøde) d. 24/03-2020:**
 * Grundet coronavirus og den midlertidlige karantæne, foregår gruppemødet endnu engang på Discord og Microsoft Teams.
