@@ -7,7 +7,9 @@ Roller for logbog skrivning:
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 31/03-2020:**
-* N/A
+* Hvad har jeg lavet siden sidst? (Til vi)
+* Hvad vil jeg lave til næste gang? (Til vi)
+* Er der noget der forhindrer mig at nå dette? (Til vi)
 
 **Referat for vejledermødet d. 31/03-2020:**
 * N/A
