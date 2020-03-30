@@ -10,7 +10,7 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 * Vis klassekandidatskemaet.
 
 **Dagsorden for gruppemøde d. 31/03-2020:**
-* Alle besvarer scrum spørgsmål: Hvad har jeg lavet siden sidst? Hvad vil jeg lave til næste gange? Er der noget der forhindrer mig at nå dette?
+* Alle besvarer scrum spørgsmål: Hvad har jeg lavet siden sidst? Hvad vil jeg lave til næste gang? Er der noget der forhindrer mig at nå dette?
 * Forklar Scrum sprint planner boarded med de forskellige kolonner gennem iterationerne.
 * Direkte GitHub implementering i IntelliJ. 
 * Påbegyndelse af groft design model, med hurtig spring til implementering.
