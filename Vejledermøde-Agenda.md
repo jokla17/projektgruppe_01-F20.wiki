@@ -2,7 +2,7 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 31/03-2020:**
 * Mht. projektrapport skabelonen fra 1. semester, hvordan skal inceptionsdokumentet vedlægges og skal der bl.a. dannes en ny indledning for rapporten? 
-* Lone havde meget fokus på implementering ift. til semesterprojektet igår til GSE forelæsning, og at vi allerede nu skal lave en komplet UML design klasse. Den skal være så specifik som muligt, således der kan implementeres meget snarest. Hvordan skal vi forholde os til det?
+* Lone havde meget fokus på implementering ift. til semesterprojektet igår til GSE forelæsning, og at vi allerede nu skal lave en komplet UML design klasse. Den skal være så specifik som muligt, således der kan implementeres kode meget snarest. Hvordan skal vi forholde os til det?
 * Sidste uge lavede vi resterende detaljeret beskrivelser af vores brugsmønstre, noun/verb analyse for at finde klasse, attributter og metode valg og skal nu lave sekvens diagrammer og indledende klasse diagrammer - vil programmering allerede nu være gældende?
 * Vis klassekandidatskemaet.
 * En producent - skal vi håndterer det som én enkelt person eller et firma? 
