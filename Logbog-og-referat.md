@@ -9,10 +9,17 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 **Logbog for gruppemødet d. 31/03-2020:**
 * Hvad har jeg lavet siden sidst? (Til vi)
 * Hvad vil jeg lave til næste gang? (Til vi)
-* Er der noget der forhindrer mig at nå dette? (Til vi)
+* Er der noget der forhindrer mig at nå dette? (Til vi) 
 
 **Referat for vejledermødet d. 31/03-2020:**
-* N/A
+* Der skal laves en ny indledning i selve rapporten (inceptionsdokumentet skal ligges som bilag)
+* UML værktøjer skal bruges mens man programmere - heraf bl.a. sekvensdiagrammer. 
+* Man kunne lave et snapshot lige nu af UML diagrammerne. 
+* Producent skal være en person - bruger. 
+* Udsendelse attributter kan separere som programspecifikpioner - lave et array med attributter (ingen nulls)
+* Tage checklisten til rapporten - projektreview (koncentrer på specifikke afsnit - drop alt om konklusion) 
+* Tage skærmbilleder af Scrum planner for rapporten. 
+* Kenneths holdning til kommentarer er at man skal have færre - dog godt og have mens man måske udvikler. 
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 27/03-2020:**
 * Der blev viderearbejdet med klassekandidaterne, hvor gruppen drøftede hvilke attributter hver klasse skulle indeholde, 
