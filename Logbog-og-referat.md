@@ -6,10 +6,16 @@ Roller for logbog skrivning:
 
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
+
+
+
+-------------------------------------------------------------------
 **Logbog for gruppemødet d. 31/03-2020:**
-* Hvad har jeg lavet siden sidst? (Til vi)
-* Hvad vil jeg lave til næste gang? (Til vi)
-* Er der noget der forhindrer mig at nå dette? (Til vi) 
+* Det første gruppen gjorde var at kigge på "klassekandidat skemaet" og fandt de klassekandidater der skulle arbejdes ud fra.
+* Herefter blev der udarbejdet CRC-kort med ansvarsområder og samarbejdspartner.
+* Herefter blev der lavet UML-Klassediagrammer, hvorefter det blev lagt ud i 3-lags arkitektur.
+
+
 
 **Referat for vejledermødet d. 31/03-2020:**
 * Der skal laves en ny indledning i selve rapporten (inceptionsdokumentet skal ligges som bilag)
