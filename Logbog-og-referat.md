@@ -16,7 +16,7 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 * UML værktøjer skal bruges mens man programmere - heraf bl.a. sekvensdiagrammer. 
 * Man kunne lave et snapshot lige nu af UML diagrammerne. 
 * Producent skal være en person - bruger. 
-* Udsendelse attributter kan separere som programspecifikpioner - lave et array med attributter (ingen nulls)
+* Udsendelse attributter kan separeres som programspecifikationer - lave et array med attributter (ingen nulls)
 * Tage checklisten til rapporten - projektreview (koncentrer på specifikke afsnit - drop alt om konklusion) 
 * Tage skærmbilleder af Scrum planner for rapporten. 
 * Kenneths holdning til kommentarer er at man skal have færre - dog godt og have mens man måske udvikler. 
