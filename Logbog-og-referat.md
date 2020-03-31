@@ -6,16 +6,13 @@ Roller for logbog skrivning:
 
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
-
-
-
--------------------------------------------------------------------
 **Logbog for gruppemødet d. 31/03-2020:**
 * Det første gruppen gjorde var at kigge på "klassekandidat skemaet" og fandt de klassekandidater der skulle arbejdes ud fra.
-* Herefter blev der udarbejdet CRC-kort med ansvarsområder og samarbejdspartner.
-* Herefter blev der lavet UML-Klassediagrammer, hvorefter det blev lagt ud i 3-lags arkitektur.
-
-
+* Herefter blev der fundet udsagnsord fra alle de detaljeret brugsmønstre under brugsmønsterrealiseringen.
+* Dernæst blev der udarbejdet CRC-kort med ansvarsområder og samarbejdspartner.
+* Sidst blev der lavet henholdvis et indledende domænemodel, domænemodel i trelags arkitektur, og UML-Klassediagrammer i design med flere detaljer.
+* Samtidig blev grundlaget for implementering lavet, hvor gruppen fik integreret GitHub i IntelliJ, således der kunne pulles/og committes direkte. 
+* Herunder blev arkitekturens tre lag dannet, med de klasser (uden indhold) i de forskellige lag.  
 
 **Referat for vejledermødet d. 31/03-2020:**
 * Der skal laves en ny indledning i selve rapporten (inceptionsdokumentet skal ligges som bilag)
