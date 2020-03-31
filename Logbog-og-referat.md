@@ -13,6 +13,7 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 * Sidst blev der lavet henholdvis et indledende domænemodel, domænemodel i trelags arkitektur, og UML-Klassediagrammer i design med flere detaljer.
 * Samtidig blev grundlaget for implementering lavet, hvor gruppen fik integreret GitHub i IntelliJ, således der kunne pulles/og committes direkte. 
 * Herunder blev arkitekturens tre lag dannet, med de klasser (uden indhold) i de forskellige lag.  
+* Mødes fredag d. 31-03-2020 for at se på MCPS TA kl 09:00 og projektet.
 
 **Referat for vejledermødet d. 31/03-2020:**
 * Der skal laves en ny indledning i selve rapporten (inceptionsdokumentet skal ligges som bilag)
