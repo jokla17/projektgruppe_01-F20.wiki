@@ -1,5 +1,11 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 -------------------------------------------------------------------
+**Dagsorden for vejledermøde d. 14/03-2020:**
+* Visning af hvad gruppen har formået at lave af analyse og design diagrammer (fokus på sekvens og klasse diagrammer)
+* Måden gruppen har integreret GitHub i IntelliJ og hvordan der arbejds med branches.
+* Visning af hvad der er blevet implementeret indtil videre - både ift. til kode og rapport. 
+* Hvordan gruppen fremadrettet parallelt, vil udvikle kode og opdatere diagrammer.  
+-------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 31/03-2020:**
 * Mht. projektrapport skabelonen fra 1. semester, hvordan skal inceptionsdokumentet vedlægges og skal der bl.a. dannes en ny indledning for rapporten? 
 * Lone havde meget fokus på implementering ift. til semesterprojektet igår til GSE forelæsning, og at vi allerede nu skal lave en komplet UML design klasse. Den skal være så specifik som muligt, således der kan implementeres kode meget snarest. Hvordan skal vi forholde os til det?
