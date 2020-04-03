@@ -12,6 +12,7 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 * Samtidig blev der implementeret attributter og metoder til de klasser som blev implementeret udfra diagrammet.
 * Tilsvarende så gruppen på hvordan der skulle forholdes til projektet i løbet af påskeferien, her blev vi enige om at se lidt på rapporten og kode (det vi kan) de forskellige managementsystemer i projektet.
 * AuthentificationSystem - Themi, CreditManagementSystem - Emma, ProductionManagementSystem - Tobias, UserManagementSystem - Arem, FileManagementSystem - Jonas.
+* Opdateret scrum planner på teams. 
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 31/03-2020:**
 * Det første gruppen gjorde var at kigge på "klassekandidat skemaet" og fandt de klassekandidater der skulle arbejdes ud fra.
