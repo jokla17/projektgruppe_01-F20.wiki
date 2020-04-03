@@ -6,6 +6,13 @@ Roller for logbog skrivning:
 
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
+**Logbog for gruppemødet d. 03/04-2020:**
+* Gruppen lavede det sidste ift. MCPS faget, ved at opdatere krav og lave et EAST-ADL model.
+* Der blev gennemgået det udviklede design UML klasse-diagram, ved at gå dybdegående i hvordan tingene forholder sig. 
+* Samtidig blev der implementeret attributter og metoder til de klasser som blev implementeret udfra diagrammet.
+* Tilsvarende så gruppen på hvordan der skulle forholdes til projektet i løbet af påskeferien, her blev vi enige om at se lidt på rapporten og kode (det vi kan) de forskellige managementsystemer i projektet.
+* AuthentificationSystem - Themi, CreditManagementSystem - Emma, ProductionManagementSystem - Tobias, UserManagementSystem - Arem, FileManagementSystem - Jonas.
+-------------------------------------------------------------------
 **Logbog for gruppemødet d. 31/03-2020:**
 * Det første gruppen gjorde var at kigge på "klassekandidat skemaet" og fandt de klassekandidater der skulle arbejdes ud fra.
 * Herefter blev der fundet udsagnsord fra alle de detaljeret brugsmønstre under brugsmønsterrealiseringen.
