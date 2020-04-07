@@ -1,6 +1,6 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 -------------------------------------------------------------------
-**Dagsorden for vejledermøde d. 14/03-2020:**
+**Dagsorden for vejledermøde d. 14/04-2020:**
 * Visning af hvad gruppen har formået at lave af analyse og design diagrammer (fokus på sekvens og klasse diagrammer)
 * Måden gruppen har integreret GitHub i IntelliJ og hvordan der arbejds med branches.
 * Visning af hvad der er blevet implementeret indtil videre - både ift. til kode og rapport. 
