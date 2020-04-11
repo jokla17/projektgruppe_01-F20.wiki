@@ -25,6 +25,7 @@ Overblik over hvad gruppen har lavet indtil videre mht. analyse, design og imple
 
 **Andet:**
 * Vis muligt brugergrænseflade idé lavet af gruppen.
+* Vis indhold af rapport og strukturen.
 * Vis funktionaliteten af krediterings systemet indtil videre. 
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 31/03-2020:**
