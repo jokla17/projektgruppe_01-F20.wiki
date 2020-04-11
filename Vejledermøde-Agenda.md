@@ -1,10 +1,31 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 14/04-2020:**
-* Visning af hvad gruppen har formået at lave af analyse og design diagrammer (fokus på sekvens og klasse diagrammer)
-* Måden gruppen har integreret GitHub i IntelliJ og hvordan der arbejds med branches.
-* Visning af hvad der er blevet implementeret indtil videre - både ift. til kode og rapport. 
-* Hvordan gruppen fremadrettet parallelt, vil udvikle kode og opdatere diagrammer.  
+
+Overblik over hvad gruppen har lavet indtil videre mht. analyse, design og implementerings processerne:
+
+**Analyse:**
+1. Noun/verb analyse ud fra brugsmønster realiseringen af de detaljerede brugsmønster beskrivelser. 
+2. Klassekandidat skema med navne på henholdvis klasser og attributter.
+3. CRC indeks kort med de enkelte klassers ansvars- og samarbejds områder. (attributter og metoder)
+4. Domænemodel (Indledende UML klasse diagram - uden detaljer)
+5. Enkelte sekvensdiagrammer af vigtige funktionaliteter. 
+
+**Design:**
+* Domænemodel til et detaljeret UML klasse diagram (med detaljer bl.a. parametre, typer m.m.)
+* Iterativt gennemgang af analysens arbejds processer. 
+
+**Implementering:**
+* Løbet af påskeferien, blev der delt større klasser ud mellem gruppens medlemmer, heraf: CreditManagementSystem, ProductManagementSystem, UserManagementSystem, AuthenticationManagementSystem, FileManagementSystem (DatabaseManagementSystem ventes der med).
+* Heraf skal der paralleret med kodningen, opdateres dokumentationerne fremskaffet fra analyse- og design processerne. 
+
+**Spørgsmål:**
+* Er det tilladt at bruge det samme tekst fra inceptionsdokumentet i rapporten, eller skal det fuldkommen omformuleres?
+* I hvor stor grad skal programmet fungere, ved aflevering af første iteration? 
+
+**Andet:**
+* Vis muligt brugergrænseflade idé lavet af gruppen.
+* Vis funktionaliteten af krediterings systemet indtil videre. 
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 31/03-2020:**
 * Mht. projektrapport skabelonen fra 1. semester, hvordan skal inceptionsdokumentet vedlægges og skal der bl.a. dannes en ny indledning for rapporten? 
