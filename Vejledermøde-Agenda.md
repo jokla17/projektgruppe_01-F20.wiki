@@ -24,6 +24,7 @@ Overblik over hvad gruppen har lavet indtil videre mht. analyse, design og imple
 * I hvor stor grad skal programmet fungere, ved aflevering af første iteration? 
 
 **Andet:**
+* Vis Scrum planner.
 * Vis muligt brugergrænseflade idé lavet af gruppen.
 * Vis indhold af rapport og strukturen.
 * Vis funktionaliteten af krediterings systemet indtil videre. 
