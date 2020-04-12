@@ -21,6 +21,7 @@ Overblik over hvad gruppen har lavet indtil videre mht. analyse, design og imple
 
 **Spørgsmål:**
 * Er det tilladt at bruge det samme tekst fra inceptionsdokumentet i rapporten, eller skal det fuldkommen omformuleres?
+* Mht. uml dokumentation, vil du så foretrække i rapporten den første udgave og så den sidste udgave, f.eks. klasse diagrammer?
 * I hvor stor grad skal programmet fungere, ved aflevering af første iteration? 
 
 **Andet:**
