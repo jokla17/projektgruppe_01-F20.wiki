@@ -20,8 +20,8 @@ Overblik over hvad gruppen har lavet indtil videre mht. analyse, design og imple
 * Heraf skal der paralleret med kodningen, opdateres dokumentationerne fremskaffet fra analyse- og design processerne. 
 
 **Spørgsmål:**
-* Er det tilladt at bruge det samme tekst fra inceptionsdokumentet i rapporten, eller skal det fuldkommen omformuleres?
 * Mht. uml dokumentation, vil du så foretrække i rapporten den første udgave og så den sidste udgave, f.eks. klasse diagrammer?
+* Ved login, er det relativt lige til at at lave funktionalitet til at tjekke om en bruger findes eller ej, men ift. Java, hvad er så et godt bud på at lave restriktion på klasser baseret på hvem der er logget ind?
 * I hvor stor grad skal programmet fungere, ved aflevering af første iteration? 
 
 **Andet:**
