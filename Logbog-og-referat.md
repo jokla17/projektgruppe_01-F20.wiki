@@ -8,6 +8,7 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 14/04-2020:**
 * N/A
+
 **Referat for vejledermødet d. 14/04-2020:**
 * N/A
 -------------------------------------------------------------------
