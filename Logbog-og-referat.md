@@ -6,6 +6,11 @@ Jonas, Andreas, **Wahid**, Emma, Arem
 
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
+**Logbog for gruppemødet d. 14/04-2020:**
+* N/A
+**Referat for vejledermødet d. 14/04-2020:**
+* N/A
+-------------------------------------------------------------------
 **Logbog for gruppemødet d. 03/04-2020:**
 * Gruppen lavede det sidste ift. MCPS faget, ved at opdatere krav og lave et EAST-ADL model.
 * Der blev gennemgået det udviklede design UML klasse-diagram, ved at gå dybdegående i hvordan tingene forholder sig. 
