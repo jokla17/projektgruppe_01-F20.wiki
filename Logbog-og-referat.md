@@ -13,7 +13,18 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 * Tirsdag den 21/04/2020, skal vi lave projektreview.
 
 **Referat for vejledermødet d. 14/04-2020:**
-* N/A
+* Vi skal navngive vores produktionmanagementsystem klasse til manager i stedet, det samme gælder for de andre management klasserne.
+* Klassediagrammet, med vores domæne model vil han gerne have at vi har med i første iteration. Sekvensdiagrammer skal vi ikke have i deleudgaver, men det kan vi godt med vores klassediagrammer.
+* Lave et login, som har ansvaret for alt logikken for login. Lav en metode som kan give adgang til specifikke brugere.
+* Han vil have at vi i koden i domænelaget, kan gøre et eller af andet som giver de forskellige brugere adgang på hver af deres måde i systemet. 
+* Det er godt at vi har inddelt brugerne i accesslevels.
+* Ville være bedre hvis vi kaldte det accessgroups i stedet for accesslevel.
+* Vi skal fokusere på at projektet skal måske præsenteres over zoom for de andre grupper, hvor vi forklarer hvordan vi har inddelt vores kode i lag.
+* Kenneth forventer at vi ikke nødvendigvis er færdige med kodens funktionalitet. 
+* Han vil gerne have at vi kunne færdiggøre et loginsystem til fremvisning af 1.iteration.
+* Det er ikke forventet at vi ikke er færdig med databasen inden fremvisningen af 1.iteration.
+* Der er blevet tale om hvordan eksaminer kommer til at fungere, om det bliver mundtligt eller skriftligt, men der er ikke afgjort noget endnu fra undervisningsministeriets side. 
+* Der skal ikke gøres brug af threads, måske lidt. 
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 03/04-2020:**
 * Gruppen lavede det sidste ift. MCPS faget, ved at opdatere krav og lave et EAST-ADL model.
