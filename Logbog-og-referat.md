@@ -7,7 +7,10 @@ Jonas, Andreas, **Wahid**, Emma, Arem
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 14/04-2020:**
-* N/A
+* Ved gruppemødet, fremlagde hver gruppe medlem deres kode som de havde ansvar for gennem påskeferien - herunder gav vi hinanden feedback på koden. 
+* I det meget af koden allerede var GUI-venlig, skulle domænelaget kunne kommunikere med persistens laget, for at kunne skrive/læse fra filer - dette blev færdig lavet.
+* Tilsvarende blev der set på ansvarsområder for rapporten, og hvordan og hvorledes der skal samarbejdes mellem dem.
+* Tirsdag den 21/04/2020, skal vi lave projektreview.
 
 **Referat for vejledermødet d. 14/04-2020:**
 * N/A
