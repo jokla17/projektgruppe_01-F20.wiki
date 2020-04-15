@@ -11,6 +11,10 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 * I det meget af koden allerede var GUI-venlig, skulle domænelaget kunne kommunikere med persistens laget, for at kunne skrive/læse fra filer - dette blev færdig lavet.
 * Tilsvarende blev der set på ansvarsområder for rapporten, og hvordan og hvorledes der skal samarbejdes mellem dem.
 * Tirsdag den 21/04/2020, skal vi lave projektreview.
+* Lav overbliks elementer for HJEM page i GUI.
+* Gør at produktionerne har deres relateret krediteringer i GUI'en. 
+* Føj Emma og Jonases user manager kode til GUI'en samt lav nodes osv.
+* Forsøg at lav restriktion på når man har access level 1 (producer) eller 2 (system administrator), og ingen (Guest user)
 
 **Referat for vejledermødet d. 14/04-2020:**
 * Vi skal navngive vores produktionmanagementsystem klasse til manager i stedet, det samme gælder for de andre management klasserne.
