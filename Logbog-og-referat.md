@@ -15,6 +15,7 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 * Gør at produktionerne har deres relateret krediteringer i GUI'en. 
 * Føj Emma og Jonases user manager kode til GUI'en samt lav nodes osv.
 * Forsøg at lav restriktion på når man har access level 1 (producer) eller 2 (system administrator), og ingen (Guest user)
+* Gøre klasserne rene og opdatere hhv. klasse diagrammet og andre.
 
 **Referat for vejledermødet d. 14/04-2020:**
 * Vi skal navngive vores produktionmanagementsystem klasse til manager i stedet, det samme gælder for de andre management klasserne.
