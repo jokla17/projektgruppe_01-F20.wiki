@@ -2,14 +2,14 @@ Roller for referat skrivning:
 Emma, Wahid, **Arem**, Andreas, Jonas
 
 Roller for logbog skrivning:
-Jonas, Andreas, **Wahid**, Emma, Arem
+Jonas, Andreas, Wahid, **Emma**, Arem
 
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 16/04-2020:**
 * Ved gruppemødet gennemgik gruppen først diverese fejl og mangler i systemet for at få et overblik over hvad der mangler at blive lavet.
-* De forskellige opgaver blev delt ud mellem gruppemedlemmere, og der blev startet med authenticator klassen som skulle have restriktioner og adgangskontrol de bestemte adgangsniveauer.
-* MainController klassen fik tilføjet funktionaliteter i form at logge ud fra home scenen og ende tilbage på forsiden hvor man kan logge ind.
+* De forskellige opgaver blev delt ud mellem gruppemedlemmere, og der blev startet med authenticator klassen som skulle have restriktioner og adgangskontrol til de bestemte adgangsniveauer.
+* MainController klassen fik tilføjet funktionaliteter i form at logge ud fra homescenen og ende tilbage på forsiden hvor man kan logge ind.
 * Derudover blev der tilføjet så systemet tjekker hvilke brugere der er logget på og husker dem.
 * Dernæst blev der lavet CRUD optimering til krediteringerne, så man nu kan slette og tilføje krediteringer og systemet opdaterer det korrekt.
 * Til sidst blev der lavet en GUI scene til userController klassen og optimereret kode dertil, så man kan tilføje brugere og opdatere brugerlisten ud fra hvilket ID der bliver givet til den pågældende bruger. Derudover blev systemadministrator og producer listen delt op, så man kan tilføje og slette dem sepererat uden konflikter.
