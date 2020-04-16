@@ -1,5 +1,8 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 -------------------------------------------------------------------
+**Dagsorden for vejledermøde d. 21/04-2020:**
+* Sender agenda til Kenneth den 16/04-2020, samt melding om mødetid kl 08:15 på tirsdag.
+-------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 14/04-2020:**
 
 Overblik over hvad gruppen har lavet indtil videre mht. analyse, design og implementerings processerne:
