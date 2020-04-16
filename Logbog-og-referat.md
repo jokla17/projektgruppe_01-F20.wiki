@@ -6,6 +6,12 @@ Jonas, Andreas, **Wahid**, Emma, Arem
 
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
+**Logbog for gruppemødet d. 16/04-2020:**
+* Fremlægger: Jonas - med Wahid som alternativ. 
+* Feedback: Emma og Arem 
+* Backup-presenter: Wahid 
+* Moderator: Andreas 
+-------------------------------------------------------------------
 **Logbog for gruppemødet d. 14/04-2020:**
 * Ved gruppemødet, fremlagde hver gruppe medlem deres kode som de havde ansvar for gennem påskeferien - herunder gav vi hinanden feedback på koden. 
 * I det meget af koden allerede var GUI-venlig, skulle domænelaget kunne kommunikere med persistens laget, for at kunne skrive/læse fra filer - dette blev færdig lavet.
