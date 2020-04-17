@@ -1,7 +1,14 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 -------------------------------------------------------------------
-**Dagsorden for vejledermøde d. 21/04-2020:**
-* Sender agenda til Kenneth den 16/04-2020, samt melding om mødetid kl 08:15 på tirsdag.
+**Dagsorden for vejledermøde d. 28/04-2020:**
+* Grundet projektreview den 21/04-2020 kl 12:00, er der ikke obligatorisk vejledermøde kl 08:15. 
+Gruppe 1 har derfor besluttet ikke at meddele om vejledermøde den pågældende dag, således Kenneth kan have fokus på  etableringen af den virtuelle præsentation mellem holdets grupper. 
+* Der vil derudover stadigvæk blive holdt gruppemøde efter fremlæggelsen, pba. den feedback indsamlet fra de andre grupper. 
+* Tilsvarende vil der blive videre programmeret og rapport skrevet for den 1. iteration, indtil aflevering fredag d. 24/04-2020, 12:00.
+* Specifikt for vejledermødet d. 28/04-2020
+1. Bliver der udleveret en database server fra SDU, således alle gruppens medlemmmer kan arbejde remote på en database, eller foregår det lokalt?
+2. Visning af den kørende kode for iteration 1, og hvad der nu skal ske for iteration 2.
+3. Visning af dokumentation heriblandt diagrammer, og projekt rapportens del afsnit.
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 14/04-2020:**
 
