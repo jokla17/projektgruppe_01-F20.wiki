@@ -1,7 +1,7 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 28/04-2020:**
-* Grundet projektreview den 21/04-2020 kl 12:00, er der ikke obligatorisk vejledermøde kl 08:15. 
+* Grundet projektreview tirsdag den 21/04-2020 kl 12:00, er der ikke obligatorisk vejledermøde kl 08:15. 
 Gruppe 1 har derfor besluttet ikke at meddele om vejledermøde den pågældende dag, således Kenneth kan have fokus på  etableringen af den virtuelle præsentation mellem holdets grupper. 
 * Der vil derudover stadigvæk blive holdt gruppemøde efter fremlæggelsen, pba. den feedback indsamlet fra de andre grupper. 
 * Tilsvarende vil der blive videre programmeret og rapport skrevet for den 1. iteration, indtil aflevering fredag d. 24/04-2020, 12:00.
