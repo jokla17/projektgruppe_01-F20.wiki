@@ -6,6 +6,17 @@ Jonas, Andreas, Wahid, Emma, **Arem**
 
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
+**Logbog for gruppemødet d. 22/04-2020:**
+* ProductionID er rettet til - (Der er lavet om, så man ikke længere kan lægge krediteringer i forkerte produktioner i form af ID, når man trykker ind på en production er dens ID gemt).
+* Lavet en søgefunktion til credit, production og users - søger mere præcist (under krediteringer søger den kun efter creditering osv.).
+* Lavet en hjemmeskærm til "almindelige" brugere.
+* Tilføjet current user - kan se hvem der er logget ind (Label der viser hvem der er logget ind).
+* Ændret adgangsniveau i userscenen til radio buttons.
+* At oprette krediteringer er blevet mere intuitivt.
+* Der er lavet celleopdeling på listviews.
+* Hjemmeskærmen har en søgefunktion, hvor der kan søges på produktioner og krediteringer. 
+* Knap i loginsiden, som kan føre brugeren til forsiden er oprettet.
+-------------------------------------------------------------------
 **Logbog for gruppemødet d. 16/04-2020:**
 * Ved gruppemødet gennemgik gruppen først diverese fejl og mangler i systemet for at få et overblik over hvad der mangler at blive lavet.
 * De forskellige opgaver blev delt ud mellem gruppemedlemmere, og der blev startet med authenticator klassen som skulle have restriktioner og adgangskontrol til de bestemte adgangsniveauer.
