@@ -1,5 +1,5 @@
 Roller for referat skrivning:
-Emma, Wahid, Arem, Andreas, **Jonas**
+Emma, Wahid, Arem, **Andreas**, Jonas
 
 Roller for logbog skrivning:
 Jonas, Andreas, Wahid, Emma, **Arem**
