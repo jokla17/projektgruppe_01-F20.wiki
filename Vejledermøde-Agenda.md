@@ -7,6 +7,7 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 * Feedback på henholdsvis rapporten og programmet. 
 * Hvordan og hvor grundigt skal databasens tabeller normaliseres og relationaliseres?
 * Visning af dokumentation heriblandt diagrammer, og projekt rapportens del afsnit.
+* Bud på et god og hensigtsmæssigt opbevaring af krediteringer i databasen - type af text[] array eller flere rækker med krediteringer.
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 14/04-2020:**
 
