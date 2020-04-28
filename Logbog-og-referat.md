@@ -14,7 +14,7 @@ Roller for logbog skrivning: **Jonas**, Andreas, Wahid, Emma, Arem
 * Her nåede de fleste af grupperne at få lavet deres ansvarsområder færdig.
 * Fokus var at få koblet de forskellige klasser op til databasen i stedet for tekstfilen.
 
-** Spørgsmål i forhold til Agenda **
+**Spørgsmål i forhold til Agenda**
 * Der blev ikke givet en database server fra SDU - vi kan spørge Jakob om der er en anden smart måde eller hvordan det 
  kunne gøres.
 * Vi skal ikke sætte databasen op til eksamen, der skal være oprettet SQL osv. Men Kenneth/censor skal selv sætte det op.
