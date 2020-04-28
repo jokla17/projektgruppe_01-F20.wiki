@@ -4,17 +4,21 @@ Roller for referat skrivning: Emma, Wahid, Arem, **Andreas**, Jonas
 
 Roller for logbog skrivning: **Jonas**, Andreas, Wahid, Emma, Arem
 
-**Referat af vejledermødet 28/04-2020:**
-* Arbejdet inden vejledermøde
-* Vi startede dagen med at møde til almindelig tid 8:15.Her kiggede gruppen på hvilke ting der skulle laves og/eller 
-* fikses inden vejledermødet kl. 12:15 (rykket grundet Kenneth havde en anden aftale)*
-* Gruppen valgte herefter at dele sig ud i 3 grupper og hver gruppe fik deres ansvarsområde:Arem og Wahid:Jonas og 
-* Andreas: Admin/systemadmin
-* Emma: producer
-* Her nåede de fleste af grupperne at få lavet deres ansvarsområder færdig.
-* Fokus var at få koblet de forskellige klasser op til databasen i stedet for tekstfilen.
+-------------------------------------------------------------------
+**Logbog for gruppemøde d.28/4-2020:**
+* Vi startede dagen med at møde til almindelig tid 8:15.Her kiggede gruppen på hvilke ting der skulle laves og/eller fikses inden vejledermødet kl. 12:15 (rykket grundet Kenneth havde en anden aftale)
+* Gruppen valgte herefter at dele sig ud i 3 grupper og hver gruppe fik deres ansvarsområde. Dette område omhandlede hvilken klasse der skulle implementeres til at kunne koble op, samt udføre CRUD på databasen:
+* Arem og Wahid: Productioner
+* Jonas og Andreas: Admin/systemadmin
+* Emma: Producer
+* Her nåede de fleste af grupperne at få lavet deres ansvarsområder færdig. Producer klassen mangler nogle enkelte operationer
+* Fokus var at få koblet de forskellige klasser op til databasen i stedet for tekstfilen.
+* GenerateUserId() metoden kører ikke som den skal og skal fikses på et senere tidspunkt
 
-**Spørgsmål i forhold til Agenda**
+-------------------------------------------------------------------
+
+**Referat af vejledermødet 28/04-2020:**
+
 * Der blev ikke givet en database server fra SDU - vi kan spørge Jakob om der er en anden smart måde eller hvordan det 
  kunne gøres.
 * Vi skal ikke sætte databasen op til eksamen, der skal være oprettet SQL osv. Men Kenneth/censor skal selv sætte det op.
