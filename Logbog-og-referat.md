@@ -14,6 +14,10 @@ Roller for logbog skrivning: **Jonas**, Andreas, Wahid, Emma, Arem
 * Her nåede de fleste af grupperne at få lavet deres ansvarsområder færdig. Producer klassen mangler nogle enkelte operationer
 * Fokus var at få koblet de forskellige klasser op til databasen i stedet for tekstfilen.
 * GenerateUserId() metoden kører ikke som den skal og skal fikses på et senere tidspunkt
+* currentUser() skal laves om, så den ikke instantierer et User-objekt, men mere specifikt enten en producer eller en admin, så deres ID'er kan hentes til andre operationer
+
+**Opgaver til gruppen til næste møde**
+Alle færdiggør det arbejde som de ikke fik afsluttet på dagen. Det vil sige, at til næste gruppemøde, kan alle klasser på nær CreditManagement skrive til-, læse fra-, opdatere- og slette i databasen.
 
 -------------------------------------------------------------------
 
