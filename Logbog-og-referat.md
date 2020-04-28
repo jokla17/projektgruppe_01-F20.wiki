@@ -1,6 +1,37 @@
 Roller for referat skrivning:
 Emma, Wahid, Arem, **Andreas**, Jonas
 
+* Arbejdet inden vejledermøde
+* Vi startede dagen med at møde til almindelig tid 8:15.Her kiggede gruppen på hvilke ting der skulle laves og/eller 
+* fikses inden vejledermødet kl. 12:15 (rykket grundet Kenneth havde en anden aftale)*
+* Gruppen valgte herefter at dele sig ud i 3 grupper og hver gruppe fik deres ansvarsområde:Arem og Wahid:Jonas og 
+* Andreas: Admin/systemadmin
+* Emma: producer
+
+*Her nåede de fleste af grupperne at få lavet deres ansvarsområder færdig.
+*Fokus var at få koblet de forskellige klasser op til databasen i stedet for tekstfilen.
+
+*Spørgsmål i forhold til Agenda
+*Der blev ikke givet en database server fra SDU - vi kan spørge Jakob om der er en anden smart måde eller hvordan det 
+ kunne gøres.
+
+*Vi skal ikke sætte databasen op til eksamen, der skal være oprettet SQL osv. Men Kenneth/censor skal selv sætte det op.
+
+*Der må gerne ligge noget logik i eventhandlerne, men det skal helst være det grafiske, såsom at vise et navn, efternavn *osv. Det der beregner/taler med databasen osv. Skal helst ligge i domænelaget.
+
+*Hvordan og hvor grundigt skal databasens tabeller normaliseres og rationaliseres? Så grundigt som muligt
+	- ikke de store forventninger, lyder det til i forhold til Kenneth
+
+*Tekstarrayet er ikke smart, det er vores nødsituation.
+
+*Der blev snakket lidt om eksamensformen og hvordan vi har det med dette.
+
+*Kenneth ønsker at vi sigter efter at være færdig med selve programmet i uge 20 og bruger uge 21-22 til at teste og få 
+ lavet det sidste rapport.
+
+*Ville være et stort plus at få lavet unitest hvis dette kan nås
+
+
 Roller for logbog skrivning:
 **Jonas**, Andreas, Wahid, Emma, Arem
 
