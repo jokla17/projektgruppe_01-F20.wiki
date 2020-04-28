@@ -8,28 +8,22 @@ Emma, Wahid, Arem, **Andreas**, Jonas
 * Andreas: Admin/systemadmin
 * Emma: producer
 
-*Her nåede de fleste af grupperne at få lavet deres ansvarsområder færdig.
-*Fokus var at få koblet de forskellige klasser op til databasen i stedet for tekstfilen.
+* Her nåede de fleste af grupperne at få lavet deres ansvarsområder færdig.
+* Fokus var at få koblet de forskellige klasser op til databasen i stedet for tekstfilen.
 
-*Spørgsmål i forhold til Agenda
-*Der blev ikke givet en database server fra SDU - vi kan spørge Jakob om der er en anden smart måde eller hvordan det 
+* Spørgsmål i forhold til Agenda
+* Der blev ikke givet en database server fra SDU - vi kan spørge Jakob om der er en anden smart måde eller hvordan det 
  kunne gøres.
-
-*Vi skal ikke sætte databasen op til eksamen, der skal være oprettet SQL osv. Men Kenneth/censor skal selv sætte det op.
-
-*Der må gerne ligge noget logik i eventhandlerne, men det skal helst være det grafiske, såsom at vise et navn, efternavn *osv. Det der beregner/taler med databasen osv. Skal helst ligge i domænelaget.
-
-*Hvordan og hvor grundigt skal databasens tabeller normaliseres og rationaliseres? Så grundigt som muligt
+* Vi skal ikke sætte databasen op til eksamen, der skal være oprettet SQL osv. Men Kenneth/censor skal selv sætte det op.
+* Der må gerne ligge noget logik i eventhandlerne, men det skal helst være det grafiske, såsom at vise et navn, efternavn 
+ osv. Det der beregner/taler med databasen osv. Skal helst ligge i domænelaget.
+* Hvordan og hvor grundigt skal databasens tabeller normaliseres og rationaliseres? Så grundigt som muligt
 	- ikke de store forventninger, lyder det til i forhold til Kenneth
-
-*Tekstarrayet er ikke smart, det er vores nødsituation.
-
-*Der blev snakket lidt om eksamensformen og hvordan vi har det med dette.
-
-*Kenneth ønsker at vi sigter efter at være færdig med selve programmet i uge 20 og bruger uge 21-22 til at teste og få 
- lavet det sidste rapport.
-
-*Ville være et stort plus at få lavet unitest hvis dette kan nås
+* Tekstarrayet er ikke smart, det er vores nødsituation.
+* Der blev snakket lidt om eksamensformen og hvordan vi har det med dette.
+* Kenneth ønsker at vi sigter efter at være færdig med selve programmet i uge 20 og bruger uge 21-22 til at teste og få 
+  lavet det sidste rapport.
+* Ville være et stort plus at få lavet unitest hvis dette kan nås
 
 
 Roller for logbog skrivning:
