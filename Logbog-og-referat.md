@@ -1,13 +1,17 @@
-Roller for referat skrivning:
+Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
+-------------------------------------------------------------------
+Roller for referat skrivning: 
 Emma, Wahid, Arem, **Andreas**, Jonas
+Roller for logbog skrivning:
+**Jonas**, Andreas, Wahid, Emma, Arem
 
+**Referat af vejledermødet 28/04-2020:**
 * Arbejdet inden vejledermøde
 * Vi startede dagen med at møde til almindelig tid 8:15.Her kiggede gruppen på hvilke ting der skulle laves og/eller 
 * fikses inden vejledermødet kl. 12:15 (rykket grundet Kenneth havde en anden aftale)*
 * Gruppen valgte herefter at dele sig ud i 3 grupper og hver gruppe fik deres ansvarsområde:Arem og Wahid:Jonas og 
 * Andreas: Admin/systemadmin
 * Emma: producer
-
 * Her nåede de fleste af grupperne at få lavet deres ansvarsområder færdig.
 * Fokus var at få koblet de forskellige klasser op til databasen i stedet for tekstfilen.
 
@@ -26,10 +30,6 @@ Emma, Wahid, Arem, **Andreas**, Jonas
 * Ville være et stort plus at få lavet unitest hvis dette kan nås
 
 
-Roller for logbog skrivning:
-**Jonas**, Andreas, Wahid, Emma, Arem
-
-Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
 **Logbog for gruppemødet d. 22/04-2020:**
 * ProductionID er rettet til - (Der er lavet om, så man ikke længere kan lægge krediteringer i forkerte produktioner i form af ID, når man trykker ind på en production er dens ID gemt).
