@@ -17,6 +17,7 @@ Roller for logbog skrivning: Jonas, **Andreas**, Wahid, Emma, Arem
 * currentUser() skal laves om, så den ikke instantierer et User-objekt, men mere specifikt enten en producer eller en admin, så deres ID'er kan hentes til andre operationer
 
 **Opgaver til gruppen til næste møde**
+
 Alle færdiggør det arbejde som de ikke fik afsluttet på dagen. Det vil sige, at til næste gruppemøde, kan alle klasser på nær CreditManagement skrive til-, læse fra-, opdatere- og slette i databasen.
 
 -------------------------------------------------------------------
