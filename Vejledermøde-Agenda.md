@@ -1,5 +1,12 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 -------------------------------------------------------------------
+**Dagsorden for vejledermøde d. 05/05-2020:**
+* Ingen konkrete spørgsmål indtil videre.
+* Kort forklaring om hvad gruppen har formået at lave mht. databaseudvikling og tilkobling til Java koden vedr.
+DatabaseManager. 
+* Mulig visning af henholdvis database tabellerne og hierarkiet, samt Teams Scrum Planner.
+* Mål for projektet i uge 19. 
+-------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 28/04-2020:**
 * Bliver der udleveret en database server fra SDU, således alle gruppens medlemmmer kan arbejde remote på en database, eller foregår det lokalt?
 * Må logik ift. funktionalitet være på event-handlers, eller være fuldkommen inde i domæne laget?
