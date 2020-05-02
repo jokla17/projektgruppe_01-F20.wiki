@@ -15,6 +15,8 @@ Roller for logbog skrivning: Jonas, **Andreas**, Wahid, Emma, Arem
 * Fokus var at få koblet de forskellige klasser op til databasen i stedet for tekstfilen.
 * GenerateUserId() metoden kører ikke som den skal og skal fikses på et senere tidspunkt
 * currentUser() skal laves om, så den ikke instantierer et User-objekt, men mere specifikt enten en producer eller en admin, så deres ID'er kan hentes til andre operationer
+* Ændre alle tabellernes id'er til at være af typen serial og auto_increment.
+* Fjern home siden på GUI'en 
 
 **Opgaver til gruppen til næste møde**
 
