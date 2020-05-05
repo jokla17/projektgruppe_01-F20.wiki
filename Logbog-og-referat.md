@@ -10,7 +10,23 @@ Roller for logbog skrivning: Jonas, Andreas, **Wahid**, Emma, Arem
 * N/A
 
 **Referat for vejledermøde 05/5-2020:**
-* N/A
+Ingen konkrete spørgsmål men vil gerne have noget mere feedback til rapporten:
+I forhold til sekvensdiagrammet:
+Analysen handler om hvad programmet skal kunne og design og hvordan det skal gøre. Sekvensdiagrammer med objekter som snakker hinanden ligger mere i design delen. Og de små til analysen delen.
+Ingen så meget at komme efter så kenneth kedede sig da han læste den ;-)
+
+Planen for fredag er at være færdig med at have implementeret alle vores krav, så idag skal fokus være på at sætte det op med databasen. 
+I forhold til navngivningen af id: Many to many så enkelte krediteringen kan kobles til flere produktioner og samme måde den anden vejr rundt.
+Det synes kenneth fungerer fint, ellers kan man bruge one-to-many credits, men vores fungerer udemærket. 
+Rolle id virker unødvendigt, men fx i credittabllen kunne man normalisere det med rolle id så fx man ikke har 100 klippere og det bliver duplikeret. Så evt lave rolle id? 
+
+Generel info fra kenneth:
+Eksamensformen er blevet sendt ud på mail og information fra lone, og video præsentationen skal indeholde vores fremvisning af vores produkt som en demo, og ingen gruppe eksamen men kenneth og censor skal i stedet bedømme vores rapport og videopræsentation, også derefter individuel eksamen, og til sidst en fælles feedback. 
+Må en person bare lave videoen da det er svært at klippe sammen fra alle?? Mere info kommer, så det er måske en meget god ide. 
+
+Og i denne uge skal der meldes ud om folk ikke deltager i gruppen. 
+
+
 -------------------------------------------------------------------
 **Logbog for gruppemøde d.28/4-2020:**
 * Vi startede dagen med at møde til almindelig tid 8:15.Her kiggede gruppen på hvilke ting der skulle laves og/eller fikses inden vejledermødet kl. 12:15 (rykket grundet Kenneth havde en anden aftale)
