@@ -4,9 +4,10 @@ Roller for referat skrivning: Emma, Wahid, Arem, Andreas, **Jonas**
 
 Roller for logbog skrivning: Jonas, **Andreas**, Wahid, Emma, Arem
 -------------------------------------------------------------------
-**Logbog for gruppemøde d.05/5-2020:**
+**Logbog for gruppemøde 05/5-2020:**
 * N/A
-**Referat for vejledermøde d.05/5-2020:**
+
+**Referat for vejledermøde 05/5-2020:**
 * N/A
 -------------------------------------------------------------------
 **Logbog for gruppemøde d.28/4-2020:**
