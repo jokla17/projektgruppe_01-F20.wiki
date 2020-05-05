@@ -11,13 +11,13 @@ Roller for logbog skrivning: Jonas, Andreas, **Wahid**, Emma, Arem
 
 **Referat for vejledermøde 05/5-2020:**
 Feedback til rapporten:
-I forhold til sekvensdiagrammet:
+* I forhold til sekvensdiagrammet:
 Analysen handler om hvad programmet skal kunne og design er hvordan det skal gøre så sekvensdiagrammer med objekter som snakker med hinanden ligger mere i design delen. Og de små simple sekvensdiagrammer til analysen delen.
-I forhold til navngivningen af id: Many to many så enkelte krediteringen kan kobles til flere produktioner og samme måde den anden vej rundt. Feedback fra kenneth at det fungerer fint, ellers kan man bruge one-to-many credits, men ikke et krav. Rolle id virker unødvendigt, men fx i credittabllen kunne man normalisere det med rolle id så fx man ikke har 100 klippere og det bliver duplikeret. 
+* I forhold til navngivningen af id: Many to many så enkelte krediteringen kan kobles til flere produktioner og samme måde den anden vej rundt. Feedback fra kenneth at det fungerer fint, ellers kan man bruge one-to-many credits, men ikke et krav. Rolle id virker unødvendigt, men fx i credittabllen kunne man normalisere det med rolle id så fx man ikke har 100 klippere og det bliver duplikeret. 
 
-Generel info fra kenneth:
+* Generel info fra kenneth:
 Eksamensformen er blevet sendt ud på mail og information fra lone, og video præsentationen skal indeholde vores fremvisning af vores produkt som en demo, og ingen gruppe eksamen men kenneth og censor skal i stedet bedømme vores rapport og videopræsentation, også derefter individuel eksamen, og til sidst en fælles feedback. 
-Må en person bare lave videoen da det er svært at klippe sammen fra alle?? Mere info kommer, så det er måske en meget god ide. Og i denne uge skal der meldes ud om folk ikke deltager i gruppen. 
+* Må en person bare lave videoen da det er svært at klippe sammen fra alle?? Mere info kommer, så det er måske en meget god ide. Og i denne uge skal der meldes ud om folk ikke deltager i gruppen. 
 
 
 -------------------------------------------------------------------
