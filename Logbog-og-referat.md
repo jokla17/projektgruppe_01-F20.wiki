@@ -3,7 +3,11 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 Roller for referat skrivning: Emma, Wahid, Arem, Andreas, **Jonas**
 
 Roller for logbog skrivning: Jonas, **Andreas**, Wahid, Emma, Arem
-
+-------------------------------------------------------------------
+**Logbog for gruppemøde d.05/5-2020:**
+* N/A
+**Referat for vejledermøde d.05/5-2020:**
+* N/A
 -------------------------------------------------------------------
 **Logbog for gruppemøde d.28/4-2020:**
 * Vi startede dagen med at møde til almindelig tid 8:15.Her kiggede gruppen på hvilke ting der skulle laves og/eller fikses inden vejledermødet kl. 12:15 (rykket grundet Kenneth havde en anden aftale)
