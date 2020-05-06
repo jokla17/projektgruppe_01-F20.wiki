@@ -7,7 +7,10 @@ Roller for logbog skrivning: Jonas, Andreas, **Wahid**, Emma, Arem
 
 -------------------------------------------------------------------
 **Logbog for gruppemøde 05/5-2020:**
-* N/A
+* Projekgruppen videreførte arbejdet vedr. database kobling for hhv. brugere og krediteringer.
+* Der blev udviklet procedurer for at kunne indsætte og slette krediteringer på en håndterlig både.
+* Koblingen af filemanager til programmets funktionalitet skulle fuldkommen være væk, således database
+var det helt grundlæggende.
 
 **Referat for vejledermøde 05/5-2020:**
 Feedback til rapporten:
