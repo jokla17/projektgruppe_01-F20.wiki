@@ -1,5 +1,10 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 -------------------------------------------------------------------
+**Dagsorden for vejledermøde d. 12/05-2020:**
+* Visning af hhv. kildekoden og programmet til Ajate Credit Management.
+* Ikke så essentielt, men vores rapport runder de 100 sider - hvilke afsnit tæller med, hvilke gør ikke. 
+* Fokus på decideret JUnit test. 
+-------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 05/05-2020:**
 * Ingen konkrete spørgsmål indtil videre.
 * Kort forklaring om hvad gruppen har formået at lave mht. databaseudvikling og tilkobling til Java koden vedr.
