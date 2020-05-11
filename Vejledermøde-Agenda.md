@@ -2,6 +2,8 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 12/05-2020:**
 * Visning af hhv. kildekoden og programmet til Ajate Credit Management.
+* Gruppe videoen som skal afleveres ca. 1 uge før eksamen, skal den være vedlagt webcams af gruppens medlemmer på videoen,
+eller bare ren voice-over?
 * Ikke så essentielt, men vores rapport runder de 100 sider - hvilke afsnit tæller med, hvilke gør ikke. 
 * Fokus på decideret JUnit test. 
 -------------------------------------------------------------------
