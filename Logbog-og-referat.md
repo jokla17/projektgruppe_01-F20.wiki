@@ -6,6 +6,12 @@ Roller for referat skrivning: Emma, **Arem**, Wahid, Andreas, Jonas
 Roller for logbog skrivning: Jonas, Andreas, Wahid, **Emma**, Arem
 
 -------------------------------------------------------------------
+**Logbog for gruppemøde 12/5-2020:**
+* Projektgruppen færdiggjorde koden til programmet idag, bl.a. fejl notifikationer til krediteringerne. 
+* Dernæst blev der arbejdet på rapporten og de sidste afsnit blev uddelt mellem gruppemedlemmerne. 
+* Der blev lavet konklusion, perspektivering, diskussion, og arbejdet videre med analyse og implementerings afsnittene.
+
+
 **Logbog for gruppemøde 05/5-2020:**
 * Projekgruppen videreførte arbejdet vedr. database kobling for hhv. brugere og krediteringer.
 * Der blev udviklet procedurer for at kunne indsætte og slette krediteringer på en håndterlig både.
