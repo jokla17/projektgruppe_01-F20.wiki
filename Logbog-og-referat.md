@@ -2,6 +2,7 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 -------------------------------------------------------------------
 
 Roller for referat skrivning: Emma, Arem, **Wahid**, Andreas, Jonas
+
 Roller for logbog skrivning: Jonas, Andreas, Wahid, **Emma**, Arem
 
 -------------------------------------------------------------------
