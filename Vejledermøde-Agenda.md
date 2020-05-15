@@ -2,8 +2,7 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 19/05-2020:**
 * Hvis muligt, så må Kenneth gerne skimme igennem de "færdige" afsnit under [Rapportskrivning](https://teams.microsoft.com/_?lm=deeplink&lmsrc=homePageWeb&cmpid=WebSignIn#/school/tab::e35dc746-4fa3-4342-852a-90bfb3b6dd0f/General?threadId=19:c55e17a8ccbe42bdb68957403bcfc11b@thread.skype&ctx=channel) fanen på Teams.
-* Har vi vores sidste vejledermøde samme uge som afleveringen af projektet. 
- 
+* Har vi vores sidste vejledermøde samme uge som afleveringen af projektet? 
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 12/05-2020:**
 * Visning af hhv. kildekoden og programmet til Ajate Credit Management.
