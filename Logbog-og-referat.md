@@ -3,7 +3,7 @@ Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet p
 
 Roller for referat skrivning: Emma, Arem, **Wahid**, Andreas, Jonas
 
-Roller for logbog skrivning: Jonas, Andreas, Wahid, **Emma**, Arem
+Roller for logbog skrivning: **Jonas**, Andreas, Wahid, Emma, Arem
 
 -------------------------------------------------------------------
 **Logbog for gruppemøde 15/5-2020:**
