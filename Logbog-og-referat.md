@@ -11,6 +11,13 @@ Roller for logbog skrivning: Jonas, Andreas, Wahid, **Emma**, Arem
 * Dernæst blev der arbejdet på rapporten og de sidste afsnit blev uddelt mellem gruppemedlemmerne. 
 * Der blev lavet konklusion, perspektivering, diskussion, og arbejdet videre med analyse og implementerings afsnittene.
 
+**Referat for vejledermøde 12/5-2020:**
+* GUI’en ser meget fin ud.
+* Til eksamen skal vi lave en video præsentation, hvor vi ikke behøver at bruge webcam, men der skal siges når det er ens 
+  egen tur til at fremlægge.
+* Diagrammer og billeder skal ligge i bilagsafsnittet, hvis det overskrider sidetal.
+* Lære og censor anbefaler at skrive i rapporten om at vi har skrevet for meget grim kode i programmet og hvorfor det er 
+  sket.
 
 **Logbog for gruppemøde 05/5-2020:**
 * Projekgruppen videreførte arbejdet vedr. database kobling for hhv. brugere og krediteringer.
