@@ -10,7 +10,21 @@ Roller for logbog skrivning: **Jonas**, Andreas, Wahid, Emma, Arem
 * N/A
 
 **Referat for vejledermøde 19/5-2020:**
-* N/A
+* Vi har sidste vejledermøde - prøve zoom af til eksamen. 
+* Rød betyder ikke som udgået, men ændret.
+* JUnit skal med i koden (og tilsvarende vises i rapporten)
+* Mappe strukturen i implementeringen - skal fordybes med link til bilag.
+* Det hele skal afleveres på black board, og ikke digital eksamen. (også videoen) 
+* En af os skal aflevere videoen (og sende 'kvitteringen' videre til resten af medlemmerne)
+* Ville være rart med enkelte segmenter. 
+* 20% inceptions og resten tæller 80%. 
+* Man skal ikke fortæller om ALLE fejl. 
+* Dagsordnen til eksamen (som forberedelse), skal ikke sendes til vejleder samt censor. 
+* Det er naturligt at blive afbrudt, men det er ikke noget dårligt. 
+* Processen m.m. tæller mest. 
+* Kenneth vil gerne skimme rapporten igennem en sidste gang på fredag. 
+* Man kan med høj sandsynlighed være i samme semestergruppe til næste semester. 
+
 -------------------------------------------------------------------
 **Logbog for gruppemøde 15/5-2020:**
 * Der er blevet skrevet i rapporten.
