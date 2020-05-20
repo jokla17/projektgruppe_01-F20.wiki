@@ -7,7 +7,10 @@ Roller for logbog skrivning: **Jonas**, Andreas, Wahid, Emma, Arem
 
 -------------------------------------------------------------------
 **Logbog for gruppemøde 19/5-2020:**
-* N/A
+* Gruppen brugte dagen efter vejledermødet på at skrive rapport
+* Det blev planlagt at til fredag d. 22/05-20 er alle afsnit der mangler indhold fyldt ud
+* Fra fredag til tirsdag d. 26/5-20 rettes rapporten til ift reviews og kommentarer til ens egne afsnit
+* Efter gruppemødet tirsdag d. 26/5-20 står den på fælles gennemlæsning og korrekturlæsning så rapporten kan afleveres senest onsdag/torsdag
 
 **Referat for vejledermøde 19/5-2020:**
 * Vi har sidste vejledermøde - prøve zoom af til eksamen. 
