@@ -1,11 +1,14 @@
 Skriv logbog inkl. referater herunder - seneste møde øverst. Hvad blev lavet på dagen, samt drøftet med vejleder om m.m.
 -------------------------------------------------------------------
 
-Roller for referat skrivning: Emma, Arem, **Wahid**, Andreas, Jonas
+Roller for referat skrivning: Emma, Arem, Wahid, **Andreas**, Jonas
 
-Roller for logbog skrivning: **Jonas**, Andreas, Wahid, Emma, Arem
+Roller for logbog skrivning: Jonas, **Andreas**, Wahid, Emma, Arem
 
 -------------------------------------------------------------------
+**Logbog for gruppemøde 22/5-2020:**
+* N/A
+
 **Logbog for gruppemøde 19/5-2020:**
 * Gruppen brugte dagen efter vejledermødet på at skrive rapport
 * Det blev planlagt at til fredag d. 22/05-20 er alle afsnit der mangler indhold fyldt ud
