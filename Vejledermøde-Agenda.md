@@ -4,6 +4,7 @@ Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal
 * Reflektivering over feedback på rapporten. 
 * Få bekræftet antal sider - og om det er i orden. 
 * Konkret, hvad forventes der i videoen (udover det som Lone har lagt op) - f.eks. fokus. 
+* Ift. videoen, ville det være bedst at man viser at programmet kan køre uafhængigt fra IntelliJ?
 * Test tabellen vedr. de centrale brugsmønster er nævnt, og om de stemmer overens med de udviklet funktionalitet - hvordan skal håndteres. 
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 19/05-2020:**
