@@ -1,7 +1,10 @@
 Agendaer til vejledermøder skrives herunder - seneste agenda øverst. Hvad skal der drøftes med vejlederen? 
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 26/05-2020:**
-* N/A
+* Reflektivering over feedback på rapporten. 
+* Få bekræftet antal sider - og om det er i orden. 
+* Konkret, hvad forventes der i videoen (udover det som Lone har lagt op) - f.eks. fokus. 
+* Test tabellen vedr. de centrale brugsmønster er nævnt, og om de stemmer overens med de udviklet funktionalitet - hvordan skal håndteres. 
 -------------------------------------------------------------------
 **Dagsorden for vejledermøde d. 19/05-2020:**
 * Hvis muligt, så må Kenneth gerne skimme igennem de "færdige" afsnit under [Rapportskrivning](https://teams.microsoft.com/_?lm=deeplink&lmsrc=homePageWeb&cmpid=WebSignIn#/school/tab::e35dc746-4fa3-4342-852a-90bfb3b6dd0f/General?threadId=19:c55e17a8ccbe42bdb68957403bcfc11b@thread.skype&ctx=channel) fanen på Teams.
