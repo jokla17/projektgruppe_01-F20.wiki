@@ -7,9 +7,10 @@ Roller for logbog skrivning: Jonas, Andreas, **Wahid**, Emma, Arem
 
 -------------------------------------------------------------------
 **Logbog for gruppemøde 26/5-2020:**
-* 
+* N/A
+
 **Referat for vejledermøde 26/5-2020:**
-*
+* N/A
 -------------------------------------------------------------------
 **Logbog for gruppemøde 22/5-2020:**
 * Gruppen uddelegeret reviews-områder til de enkelte del-afsnit i rapporten, som de enkelte gruppe medlemmer havde til ansvar at reviewe - dette gjaldt både formuleringen, om indholdet stemte overens med checklisten, og til delvist korrekturen.
