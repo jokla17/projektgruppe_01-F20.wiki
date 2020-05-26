@@ -10,7 +10,7 @@ Roller for logbog skrivning: Jonas, Andreas, **Wahid**, Emma, Arem
 * Rapporten er gennemlæst af alle gruppens medlemmer og alle tilrettelser ifm. reviews til afsnit (kommentarer og lign.) er færdiggjort
 * Der er i samme omvending læst korrektur på det meste og ved gennemlæsning har vi sikret at alle gruppemedlemmer kan stå inde for indholdet i rapporten
 * Status på rapporten er at den på nuværende tidspunkt står med en utroligt høj færdighedsgrad og hvis der er nogle rettelser i den, så er det små tilrettelser.
-* Gruppen mødes kort på torsdag kl XX:XX. Tiden her bruges på last-minute ændringer og på at få klartgjort alle filer til aflevering samt at aflevere rapport, program og SQL-kode
+* Gruppen mødes kort på torsdag d.28/05-2020 kl XX:XX. Tiden her bruges på last-minute ændringer og på at få klartgjort alle filer til aflevering samt at aflevere rapport, program og SQL-kode
 
 **Referat for vejledermøde 26/5-2020:**
 * Gruppen 
