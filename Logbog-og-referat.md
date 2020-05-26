@@ -19,6 +19,7 @@ Roller for logbog skrivning: Jonas, Andreas, **Wahid**, Emma, Arem
 * Spørgsmål til videoen i forhold til hvilken type, der er en der undersøger størrelsen på videoerne og formattet på dem som vi får svar på senere. Bliver nok den 15 juni.
 * Vise videoen først, også snak om processen bagefter med en powerpoint. God ide også at snakke lidt om casen inden videoen, men kun meget kort. Cencor kører ikke programmet, men kigger på koden og SQL scriptet og opbyggelsen af databasen. 
 * Kan ikke risikere at blive bedt om at kode for fx at fikse fejl, men man skal have programmet kørende så man kan fremvise ting han vil stille spørgsmål til. 
+* Virkelig vigtigt at vi hver især har forberedt hvad vi gerne vil sige, da der er mange grupper hvor folk kommer ind uden noget at sige. 
 
 -------------------------------------------------------------------
 **Logbog for gruppemøde 22/5-2020:**
