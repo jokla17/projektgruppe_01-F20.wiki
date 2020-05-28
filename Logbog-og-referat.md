@@ -14,13 +14,14 @@ Roller for logbog skrivning: Jonas, Andreas, **Wahid**, Emma, Arem
 
 **Referat for vejledermøde 26/5-2020:**
 * Gruppen 
-* Sekundær? En sekundær er ikke en der sætter et usecase igang, have et svar klar på hvorfor det er en primær eller sekundær.
+* Sekundær? En sekundær er ikke en der sætter en usecase igang, have et svar klar på hvorfor det er en primær eller sekundær.
 * Side 39, EER diagrammet? Skal ændres så det er til anden iteration, misvisende da det ligner det er til filhåndteringen.
 * Censor kommer til at stille spørgsmål til nogle af de lidt spændende ting, vigtigt at alle kan tingene.
 * Tabellen i forhold til test - Kan placereres i perspektiveringen eller diskussionen, da det er hvad man kunne have gjort anderledes hvis man fx havde mere tid til rådighed. 
 * Stiller spørgsmål til de ting man selv siger, også har han en liste med spørgsmål vi tilfældigt får
-* Spørgsmål til videoen i forhold til hvilken type, der er en der undersøger størrelsen på videoerne og formattet på dem som vi får svar på senere. Bliver nok den 15 juni.
-* Vise videoen først, også snak om processen bagefter med en powerpoint. God ide også at snakke lidt om casen inden videoen, men kun meget kort. Cencor kører ikke programmet, men kigger på koden og SQL scriptet og opbyggelsen af databasen. 
+* Spørgsmål til videoen i forhold til hvilken type, der er en der undersøger størrelsen på videoerne og formattet på dem som vi får svar på senere. Afleveringen af videoen bliver nok den 15 juni.
+* Vise videoen først, også snak om processen bagefter med en powerpoint. God ide også at snakke lidt om casen inden videoen, men kun meget kort. 
+*Cencor kører ikke programmet, men kigger på koden og SQL scriptet og opbyggelsen af databasen. 
 * Kan ikke risikere at blive bedt om at kode for fx at fikse fejl, men man skal have programmet kørende så man kan fremvise ting han vil stille spørgsmål til. 
 * Virkelig vigtigt at vi hver især har forberedt hvad vi gerne vil sige, da der er mange grupper hvor folk kommer ind uden noget at sige. 
 
